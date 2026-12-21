@@ -1,0 +1,312 @@
+{
+  "eyebrow": {
+    "kk": "МӘДЕНИЕТТЕРДІ ТАНЫ. ӘЛЕМДІ ТАНЫ.",
+    "ru": "ОТКРЫВАЙ КУЛЬТУРЫ. ОТКРЫВАЙ МИР.",
+    "en": "DISCOVER CULTURES. DISCOVER THE WORLD."
+  },
+  "heading": {
+    "kk": "Әлем халықтарының мерекелері",
+    "ru": "Праздники народов мира",
+    "en": "Festivals Around the World"
+  },
+  "intro": {
+    "kk": "Әр мереке — бір халықтың тарихы. Картаны зерттеп, әлемнің жарқын дәстүрлерімен танысыңыз.",
+    "ru": "Каждый праздник — история народа. Исследуйте карту и познакомьтесь с яркими традициями мира.",
+    "en": "Every festival tells a story. Explore the map and discover the traditions that bring our world together."
+  },
+  "mapNav": {
+    "kk": "Әлем картасы",
+    "ru": "Карта мира",
+    "en": "World map"
+  },
+  "catalog": {
+    "kk": "Мерекелер",
+    "ru": "Праздники",
+    "en": "Festivals"
+  },
+  "quiz": {
+    "kk": "Викторина",
+    "ru": "Викторина",
+    "en": "Quiz"
+  },
+  "about": {
+    "kk": "Жоба туралы",
+    "ru": "О проекте",
+    "en": "About"
+  },
+  "explore": {
+    "kk": "Әлемді зерттеу",
+    "ru": "Исследовать мир",
+    "en": "Explore the world"
+  },
+  "takeQuiz": {
+    "kk": "Біліміңізді тексеріңіз",
+    "ru": "Проверьте свои знания",
+    "en": "Test your knowledge"
+  },
+  "festivalsStat": {
+    "kk": "бірегей мереке",
+    "ru": "уникальных праздников",
+    "en": "unique festivals"
+  },
+  "regionsStat": {
+    "kk": "мәдени аймақ",
+    "ru": "культурных регионов",
+    "en": "cultural regions"
+  },
+  "languagesStat": {
+    "kk": "тілдегі саяхат",
+    "ru": "языка путешествия",
+    "en": "languages to explore"
+  },
+  "mapTitle": {
+    "kk": "Бір карта. Сан түрлі дәстүр.",
+    "ru": "Одна карта. Множество традиций.",
+    "en": "One map. A world of traditions."
+  },
+  "mapHint": {
+    "kk": "Мерекені ашу үшін картадағы белгіні таңдаңыз.",
+    "ru": "Выберите маркер на карте, чтобы открыть праздник.",
+    "en": "Select a pin on the map to discover a festival."
+  },
+  "allRegions": {
+    "kk": "Барлық аймақтар",
+    "ru": "Все регионы",
+    "en": "All regions"
+  },
+  "allMonths": {
+    "kk": "Барлық айлар",
+    "ru": "Все месяцы",
+    "en": "All months"
+  },
+  "region": {
+    "kk": "Аймақ",
+    "ru": "Регион",
+    "en": "Region"
+  },
+  "month": {
+    "kk": "Ай",
+    "ru": "Месяц",
+    "en": "Month"
+  },
+  "reset": {
+    "kk": "Тазарту",
+    "ru": "Сбросить",
+    "en": "Reset"
+  },
+  "central-asia": {
+    "kk": "Орталық Азия",
+    "ru": "Центральная Азия",
+    "en": "Central Asia"
+  },
+  "south-asia": {
+    "kk": "Оңтүстік Азия",
+    "ru": "Южная Азия",
+    "en": "South Asia"
+  },
+  "east-asia": {
+    "kk": "Шығыс Азия",
+    "ru": "Восточная Азия",
+    "en": "East Asia"
+  },
+  "southeast-asia": {
+    "kk": "Оңтүстік-Шығыс Азия",
+    "ru": "Юго-Восточная Азия",
+    "en": "Southeast Asia"
+  },
+  "americas": {
+    "kk": "Америка",
+    "ru": "Америка",
+    "en": "The Americas"
+  },
+  "zoomIn": {
+    "kk": "Жақындату",
+    "ru": "Приблизить",
+    "en": "Zoom in"
+  },
+  "zoomOut": {
+    "kk": "Алыстату",
+    "ru": "Отдалить",
+    "en": "Zoom out"
+  },
+  "mapReset": {
+    "kk": "Карта көрінісін қалпына келтіру",
+    "ru": "Восстановить вид карты",
+    "en": "Reset map view"
+  },
+  "mapLabel": {
+    "kk": "Интерактивті әлем картасы",
+    "ru": "Интерактивная карта мира",
+    "en": "Interactive world map"
+  },
+  "legend": {
+    "kk": "Мереке өтетін орын",
+    "ru": "Место празднования",
+    "en": "Festival location"
+  },
+  "mapFooter": {
+    "kk": "Әлемді бір мерекеден бастап таныңыз",
+    "ru": "Откройте мир, начиная с одного праздника",
+    "en": "Discover the world, one celebration at a time"
+  },
+  "catalogEye": {
+    "kk": "ДӘСТҮРЛЕР АТЛАСЫ",
+    "ru": "АТЛАС ТРАДИЦИЙ",
+    "en": "THE CULTURAL ATLAS"
+  },
+  "catalogTitle": {
+    "kk": "Мерекелерді жақынырақ таныңыз",
+    "ru": "Познакомьтесь с праздниками ближе",
+    "en": "Meet the celebrations"
+  },
+  "catalogIntro": {
+    "kk": "Әр дәстүрдің артында — ерекше тарих пен ортақ құндылықтар.",
+    "ru": "За каждой традицией — особенная история и общие ценности.",
+    "en": "Behind every tradition is a unique story and something we all share."
+  },
+  "results": {
+    "kk": "мереке табылды",
+    "ru": "праздников найдено",
+    "en": "festivals found"
+  },
+  "read": {
+    "kk": "Толығырақ",
+    "ru": "Подробнее",
+    "en": "Discover more"
+  },
+  "empty": {
+    "kk": "Мерекелер табылмады",
+    "ru": "Праздники не найдены",
+    "en": "No festivals found"
+  },
+  "emptyHint": {
+    "kk": "Басқа аймақты немесе айды таңдаңыз.",
+    "ru": "Выберите другой регион или месяц.",
+    "en": "Try a different region or month."
+  },
+  "quizEye": {
+    "kk": "КІШКЕНЕ СЫНАҚ. ҮЛКЕН ЖАҢАЛЫҚ.",
+    "ru": "МАЛЕНЬКИЙ ТЕСТ. БОЛЬШИЕ ОТКРЫТИЯ.",
+    "en": "A LITTLE QUIZ. A WORLD OF DISCOVERY."
+  },
+  "quizTitle": {
+    "kk": "Әлем дәстүрлерін қаншалықты білесіз?",
+    "ru": "Как хорошо вы знаете традиции мира?",
+    "en": "How well do you know the world’s traditions?"
+  },
+  "quizIntro": {
+    "kk": "5 сұрақ, 5 жаңа жаңалық. Саяхатыңызда үйренгеніңізді тексеріңіз.",
+    "ru": "5 вопросов, 5 новых открытий. Проверьте, что вы узнали в своём путешествии.",
+    "en": "5 questions, 5 new discoveries. Put what you’ve learned on your journey to the test."
+  },
+  "startQuiz": {
+    "kk": "Викторинаны бастау",
+    "ru": "Начать викторину",
+    "en": "Start the quiz"
+  },
+  "footer": {
+    "kk": "Мәдениеттерді жақындастыратын саяхат.",
+    "ru": "Путешествие, которое объединяет культуры.",
+    "en": "A journey that brings cultures together."
+  },
+  "educational": {
+    "kk": "Білім беру жобасы",
+    "ru": "Образовательный проект",
+    "en": "An educational project"
+  },
+  "back": {
+    "kk": "Картаға оралу",
+    "ru": "Вернуться к карте",
+    "en": "Back to the map"
+  },
+  "when": {
+    "kk": "Қашан атап өтіледі",
+    "ru": "Когда отмечают",
+    "en": "When it’s celebrated"
+  },
+  "where": {
+    "kk": "Қайда атап өтіледі",
+    "ru": "Где отмечают",
+    "en": "Where it’s celebrated"
+  },
+  "traditions": {
+    "kk": "Екі дәстүр",
+    "ru": "Две традиции",
+    "en": "Two traditions"
+  },
+  "sources": {
+    "kk": "Дереккөздер",
+    "ru": "Источники",
+    "en": "Sources"
+  },
+  "imageCredit": {
+    "kk": "Фото",
+    "ru": "Фото",
+    "en": "Photo"
+  },
+  "imageChanged": {
+    "kk": "Өлшемі өзгертілді, WebP; кадрлануы мүмкін",
+    "ru": "Изменён размер, WebP; возможно кадрирование",
+    "en": "Resized, WebP; may be cropped"
+  },
+  "question": {
+    "kk": "Сұрақ",
+    "ru": "Вопрос",
+    "en": "Question"
+  },
+  "next": {
+    "kk": "Келесі сұрақ",
+    "ru": "Следующий вопрос",
+    "en": "Next question"
+  },
+  "finish": {
+    "kk": "Нәтижені көру",
+    "ru": "Посмотреть результат",
+    "en": "See your result"
+  },
+  "correct": {
+    "kk": "Дұрыс!",
+    "ru": "Верно!",
+    "en": "That’s right!"
+  },
+  "incorrect": {
+    "kk": "Жаңа дерек білдіңіз!",
+    "ru": "Вы узнали что-то новое!",
+    "en": "Something new to discover!"
+  },
+  "result": {
+    "kk": "Сіздің нәтижеңіз",
+    "ru": "Ваш результат",
+    "en": "Your result"
+  },
+  "retry": {
+    "kk": "Қайта өту",
+    "ru": "Пройти ещё раз",
+    "en": "Try again"
+  },
+  "resultNote": {
+    "kk": "Әр жауап — әлемді тануға тағы бір қадам.",
+    "ru": "Каждый ответ — ещё один шаг к знакомству с миром.",
+    "en": "Every answer is another step towards understanding our world."
+  },
+  "aboutText": {
+    "kk": "AlemFest — әлем халықтарының мерекелері мен дәстүрлеріне арналған білім беру атласы. Біз түрлі мәдениеттерге құрметпен қарап, ортақ құндылықтарымызды тануға шақырамыз. Материалдар UNESCO, ұлттық туризм ұйымдары және Britannica деректеріне негізделген. Картаның белгілері шамамен бір өкілдік орынды көрсетеді, мерекенің толық таралу аймағын емес.",
+    "ru": "AlemFest — образовательный атлас праздников и традиций народов мира. Он приглашает с уважением знакомиться с разными культурами и находить общие ценности. Материалы основаны на данных UNESCO, национальных туристических организаций и Britannica. Маркеры показывают приблизительное репрезентативное место, а не всю территорию празднования.",
+    "en": "AlemFest is an educational atlas of the world’s festivals and traditions. It invites you to explore cultures with respect and discover shared values. Content draws on UNESCO, national tourism organisations and Britannica. Pins indicate an approximate representative location, not the entire area where a festival is celebrated."
+  },
+  "notFound": {
+    "kk": "Мереке табылмады",
+    "ru": "Праздник не найден",
+    "en": "Festival not found"
+  },
+  "language": {
+    "kk": "Тіл",
+    "ru": "Язык",
+    "en": "Language"
+  },
+  "menu": {
+    "kk": "Мәзір",
+    "ru": "Меню",
+    "en": "Menu"
+  }
+}

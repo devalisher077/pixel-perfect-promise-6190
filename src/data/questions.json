@@ -1,0 +1,202 @@
+[
+  {
+    "id": "q-nauryz",
+    "title": {
+      "kk": "Наурыз нені білдіреді?",
+      "ru": "Что символизирует Наурыз?",
+      "en": "What does Nauryz celebrate?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "kk": "Көктем мен жаңаруды",
+          "ru": "Весну и обновление",
+          "en": "Spring and renewal"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "kk": "Қыс мезгілін",
+          "ru": "Зимний сезон",
+          "en": "The winter season"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "kk": "Егін жинаудың аяқталуын",
+          "ru": "Окончание сбора урожая",
+          "en": "The end of the harvest"
+        }
+      }
+    ],
+    "correctId": "a",
+    "explanation": {
+      "kk": "Наурыз көктемгі күн мен түннің теңелуімен байланысты жаңа жылдың басталуын білдіреді.",
+      "ru": "Наурыз отмечает начало нового года, связанное с весенним равноденствием.",
+      "en": "Nauryz marks a new year associated with the spring equinox."
+    }
+  },
+  {
+    "id": "q-diwali",
+    "title": {
+      "kk": "Дивалиде қандай шамдар жағылады?",
+      "ru": "Какие лампы зажигают на Дивали?",
+      "en": "Which lamps are lit during Diwali?"
+    },
+    "options": [
+      {
+        "id": "b",
+        "text": {
+          "kk": "Көше бағдаршамдары",
+          "ru": "Светофоры",
+          "en": "Traffic lights"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "kk": "Тек электр шамдары",
+          "ru": "Только электрические лампы",
+          "en": "Only electric lights"
+        }
+      },
+      {
+        "id": "a",
+        "text": {
+          "kk": "Дийя май шамдары",
+          "ru": "Масляные лампы дийя",
+          "en": "Diya oil lamps"
+        }
+      }
+    ],
+    "correctId": "a",
+    "explanation": {
+      "kk": "Дийя — үйлер мен ғибадатханаларды жарықтандыратын кішкентай май шамы.",
+      "ru": "Дийя — небольшие масляные лампы, которыми освещают дома и храмы.",
+      "en": "Diyas are small oil lamps used to illuminate homes and temples."
+    }
+  },
+  {
+    "id": "q-hanami",
+    "title": {
+      "kk": "Ханами қандай дәстүр?",
+      "ru": "Какой традиции посвящено Ханами?",
+      "en": "What is the tradition of Hanami?"
+    },
+    "options": [
+      {
+        "id": "c",
+        "text": {
+          "kk": "Күріш жинау",
+          "ru": "Сбор риса",
+          "en": "Harvesting rice"
+        }
+      },
+      {
+        "id": "a",
+        "text": {
+          "kk": "Гүлдерді тамашалау",
+          "ru": "Любование цветами",
+          "en": "Flower viewing"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "kk": "Суға шомылу",
+          "ru": "Купание в воде",
+          "en": "Swimming"
+        }
+      }
+    ],
+    "correctId": "a",
+    "explanation": {
+      "kk": "Ханами — гүлдерді, әсіресе сакураны тамашалау дәстүрі.",
+      "ru": "Ханами — традиция любования цветами, особенно сакурой.",
+      "en": "Hanami is the tradition of appreciating flowers, especially cherry blossoms."
+    }
+  },
+  {
+    "id": "q-tet",
+    "title": {
+      "kk": "Тэт қай елдің жаңа жылы?",
+      "ru": "В какой стране Тэт отмечают как Новый год?",
+      "en": "Which country celebrates Tết as its New Year?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "kk": "Вьетнам",
+          "ru": "Вьетнам",
+          "en": "Vietnam"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "kk": "Мексика",
+          "ru": "Мексика",
+          "en": "Mexico"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "kk": "Жапония",
+          "ru": "Япония",
+          "en": "Japan"
+        }
+      }
+    ],
+    "correctId": "a",
+    "explanation": {
+      "kk": "Тэт — Вьетнамдағы ай күнтізбесі бойынша жаңа жыл.",
+      "ru": "Тэт — вьетнамский лунный Новый год.",
+      "en": "Tết is Vietnam’s Lunar New Year."
+    }
+  },
+  {
+    "id": "q-songkran",
+    "title": {
+      "kk": "Сонгкранда су нені білдіреді?",
+      "ru": "Что символизирует вода на Сонгкране?",
+      "en": "What does water symbolise during Songkran?"
+    },
+    "options": [
+      {
+        "id": "b",
+        "text": {
+          "kk": "Күздің басталуын",
+          "ru": "Начало осени",
+          "en": "The beginning of autumn"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "kk": "Саяхаттың аяқталуын",
+          "ru": "Конец путешествия",
+          "en": "The end of a journey"
+        }
+      },
+      {
+        "id": "a",
+        "text": {
+          "kk": "Тазару мен ізгі тілекті",
+          "ru": "Очищение и благополучие",
+          "en": "Cleansing and good fortune"
+        }
+      }
+    ],
+    "correctId": "a",
+    "explanation": {
+      "kk": "Су құю тазаруды, құрмет пен жаңа жылға ізгі тілекті білдіреді.",
+      "ru": "Обливание водой символизирует очищение, уважение и добрые пожелания на новый год.",
+      "en": "Pouring water symbolises cleansing, reverence and good fortune for the new year."
+    }
+  }
+]

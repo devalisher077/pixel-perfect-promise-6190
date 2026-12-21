@@ -1,0 +1,439 @@
+[
+  {
+    "id": "nauryz",
+    "region": "central-asia",
+    "months": [
+      3
+    ],
+    "coordinates": [
+      68,
+      48
+    ],
+    "name": {
+      "kk": "Наурыз",
+      "ru": "Наурыз",
+      "en": "Nauryz"
+    },
+    "place": {
+      "kk": "Қазақстан · Орталық Азия",
+      "ru": "Казахстан · Центральная Азия",
+      "en": "Kazakhstan · Central Asia"
+    },
+    "date": {
+      "kk": "21–23 наурыз",
+      "ru": "21–23 марта",
+      "en": "21–23 March"
+    },
+    "short": {
+      "kk": "Көктем, жаңару және бірлік мерекесі.",
+      "ru": "Праздник весны, обновления и единства.",
+      "en": "A celebration of spring, renewal and togetherness."
+    },
+    "description": {
+      "kk": "Наурыз күн мен түннің теңелуімен байланысты жаңа жылдың басталуын білдіреді. Қазақстанда және Орталық Азияның көптеген елдерінде отбасылар мен қауымдастықтар бас қосып, жаңа маусымды қарсы алады.",
+      "ru": "Наурыз отмечает начало нового года, связанное с весенним равноденствием. В Казахстане и многих странах Центральной Азии семьи и общины встречают новый сезон вместе.",
+      "en": "Nauryz marks a new year associated with the spring equinox. In Kazakhstan and across Central Asia, families and communities come together to welcome a new season."
+    },
+    "dateNote": {
+      "kk": "Қазақстанда негізгі мереке 21–23 наурызда өтеді. Басқа елдердегі күндер мен дәстүрлер ерекшеленуі мүмкін.",
+      "ru": "В Казахстане основные праздничные дни — 21–23 марта. Даты и обычаи в других странах могут отличаться.",
+      "en": "The main public holiday in Kazakhstan is 21–23 March. Dates and customs may differ in other countries."
+    },
+    "traditions": [
+      {
+        "kk": "Ортақ дастарқан жайып, қонақтарды қарсы алу.",
+        "ru": "Общий праздничный стол и гостеприимство.",
+        "en": "Sharing festive meals and welcoming guests."
+      },
+      {
+        "kk": "Ұлттық ойындар, музыка және қауымдастық мерекелері.",
+        "ru": "Национальные игры, музыка и общинные празднества.",
+        "en": "Traditional games, music and community celebrations."
+      }
+    ],
+    "sources": [
+      {
+        "name": "UNESCO",
+        "url": "https://ich.unesco.org/en/RL/nawrouz-novruz-nowrouz-nowrouz-nawrouz-nauryz-nooruz-nowruz-navruz-nevruz-nowruz-navruz-02097"
+      }
+    ],
+    "image": {
+      "path": "images/festivals/nauryz.webp",
+      "alt": {
+        "kk": "Наурыз мерекесі",
+        "ru": "Праздник Наурыз",
+        "en": "Nauryz celebration"
+      },
+      "source": "",
+      "license": "",
+      "author": "",
+      "licenseUrl": "",
+      "modified": true
+    }
+  },
+  {
+    "id": "diwali",
+    "region": "south-asia",
+    "months": [
+      10,
+      11
+    ],
+    "coordinates": [
+      78,
+      23
+    ],
+    "name": {
+      "kk": "Дивали",
+      "ru": "Дивали",
+      "en": "Diwali"
+    },
+    "place": {
+      "kk": "Үндістан · Оңтүстік Азия",
+      "ru": "Индия · Южная Азия",
+      "en": "India · South Asia"
+    },
+    "date": {
+      "kk": "Қазан — қараша",
+      "ru": "Октябрь — ноябрь",
+      "en": "October — November"
+    },
+    "short": {
+      "kk": "Жарықтың қараңғылықты жеңу мерекесі.",
+      "ru": "Праздник победы света над тьмой.",
+      "en": "A festival celebrating the triumph of light."
+    },
+    "description": {
+      "kk": "Дивали — индуизм, жайнизм және сикхизмдегі маңызды мереке. Бес күндік мерекеде үйлер мен ғибадатханалар шамдармен жарқырап, адамдар жақындарына сыйлықтар береді.",
+      "ru": "Дивали — важный праздник в индуизме, джайнизме и сикхизме. Во время пятидневного празднования дома и храмы озаряются огнями, а близкие обмениваются подарками.",
+      "en": "Diwali is an important festival in Hinduism, Jainism and Sikhism. During the five-day celebration, lamps illuminate homes and temples and loved ones exchange gifts."
+    },
+    "dateNote": {
+      "kk": "Күні ай күнтізбесіне сәйкес жыл сайын өзгереді. Әдетте қазан немесе қарашада өтеді; ғұрыптар өңірге және діни дәстүрге байланысты.",
+      "ru": "Дата меняется каждый год по лунному календарю, обычно приходясь на октябрь или ноябрь. Обряды зависят от региона и религиозной традиции.",
+      "en": "Dates change each year with the lunar calendar, usually falling in October or November. Observances vary by region and religious tradition."
+    },
+    "traditions": [
+      {
+        "kk": "Май құйылған дийя шамдарын жағу.",
+        "ru": "Зажигание масляных ламп — дийя.",
+        "en": "Lighting small oil lamps called diyas."
+      },
+      {
+        "kk": "Жақындарға сыйлық беру және үйлерді безендіру.",
+        "ru": "Обмен подарками и украшение домов.",
+        "en": "Exchanging gifts and decorating homes."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Britannica",
+        "url": "https://kids.britannica.com/students/article/Diwali/321568"
+      }
+    ],
+    "image": {
+      "path": "images/festivals/diwali.webp",
+      "alt": {
+        "kk": "Дивали мерекесі",
+        "ru": "Праздник Дивали",
+        "en": "Diwali celebration"
+      },
+      "source": "",
+      "license": "",
+      "author": "",
+      "licenseUrl": "",
+      "modified": true
+    }
+  },
+  {
+    "id": "hanami",
+    "region": "east-asia",
+    "months": [
+      3,
+      4,
+      5
+    ],
+    "coordinates": [
+      138,
+      36
+    ],
+    "name": {
+      "kk": "Ханами",
+      "ru": "Ханами",
+      "en": "Hanami"
+    },
+    "place": {
+      "kk": "Жапония · Шығыс Азия",
+      "ru": "Япония · Восточная Азия",
+      "en": "Japan · East Asia"
+    },
+    "date": {
+      "kk": "Наурыз — мамыр",
+      "ru": "Март — май",
+      "en": "March — May"
+    },
+    "short": {
+      "kk": "Сакура гүлдерінің өткінші сұлулығы.",
+      "ru": "Мимолётная красота цветущей сакуры.",
+      "en": "The fleeting beauty of cherry blossoms."
+    },
+    "description": {
+      "kk": "Ханами — гүлдерді, әсіресе сакураны тамашалау дәстүрі. Жапонияның саябақтары мен бақтарында адамдар көктемгі гүлдеуді қарсы алып, жақындарымен уақыт өткізеді.",
+      "ru": "Ханами — традиция любования цветами, прежде всего сакурой. В парках и садах Японии люди встречают весеннее цветение и проводят время с близкими.",
+      "en": "Hanami is the tradition of appreciating flowers, especially cherry blossoms. In parks and gardens across Japan, people welcome the spring bloom and spend time with loved ones."
+    },
+    "dateNote": {
+      "kk": "Көптеген өңірде гүлдеу наурыздың соңынан сәуірдің басына дейін болады. Ауа райы мен өңірге қарай күндері өзгереді; Хоккайдода мамырға дейін созылуы мүмкін.",
+      "ru": "Во многих регионах цветение приходится на конец марта — начало апреля. Сроки зависят от погоды и местности; на Хоккайдо сезон может продолжаться до мая.",
+      "en": "In many regions, peak bloom is in late March or early April. Timing depends on weather and location; in Hokkaido the season can extend into May."
+    },
+    "traditions": [
+      {
+        "kk": "Гүлдеген ағаштардың астында отбасылық пикник жасау.",
+        "ru": "Пикники с близкими под цветущими деревьями.",
+        "en": "Picnicking with family and friends beneath the blossoms."
+      },
+      {
+        "kk": "Сакураны тамашалап, саябақтарда серуендеу.",
+        "ru": "Прогулки по паркам и любование сакурой.",
+        "en": "Walking through parks and admiring the cherry blossoms."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Japan National Tourism Organization",
+        "url": "https://www.japan.travel/en/au/story/9-spectacular-places-see-stunning-cherry-blossoms/"
+      }
+    ],
+    "image": {
+      "path": "images/festivals/hanami.webp",
+      "alt": {
+        "kk": "Ханами мерекесі",
+        "ru": "Праздник Ханами",
+        "en": "Hanami celebration"
+      },
+      "source": "",
+      "license": "",
+      "author": "",
+      "licenseUrl": "",
+      "modified": true
+    }
+  },
+  {
+    "id": "tet",
+    "region": "southeast-asia",
+    "months": [
+      1,
+      2
+    ],
+    "coordinates": [
+      108,
+      19
+    ],
+    "name": {
+      "kk": "Тэт",
+      "ru": "Тэт",
+      "en": "Tết"
+    },
+    "place": {
+      "kk": "Вьетнам · Оңтүстік-Шығыс Азия",
+      "ru": "Вьетнам · Юго-Восточная Азия",
+      "en": "Vietnam · Southeast Asia"
+    },
+    "date": {
+      "kk": "Қаңтар — ақпан",
+      "ru": "Январь — февраль",
+      "en": "January — February"
+    },
+    "short": {
+      "kk": "Жаңа жыл, отбасы және жаңа үміт.",
+      "ru": "Новый год, семья и новые надежды.",
+      "en": "A new year of family reunions and hope."
+    },
+    "description": {
+      "kk": "Тэт — Вьетнамдағы ай күнтізбесі бойынша жаңа жыл және ең маңызды мереке. Отбасылар қайта бас қосып, ата-бабаларын құрметтейді және жаңа жылға сәттілік тілейді.",
+      "ru": "Тэт — лунный Новый год и важнейший праздник Вьетнама. Семьи воссоединяются, чтят предков и желают друг другу удачи в наступающем году.",
+      "en": "Tết is Vietnam’s Lunar New Year and its most important festival. Families reunite, honour ancestors and wish one another good fortune for the year ahead."
+    },
+    "dateNote": {
+      "kk": "Жыл сайын ай күнтізбесіне қарай қаңтар немесе ақпанда өтеді. Дайындық пен мерекелік дәстүрлер ресми демалыс күндерінен ұзағырақ созылады.",
+      "ru": "Дата меняется по лунному календарю и приходится на январь или февраль. Подготовка и традиционные празднования длятся дольше официальных выходных.",
+      "en": "The lunar calendar places Tết in January or February, with a different date each year. Preparations and traditional celebrations extend beyond the official holiday."
+    },
+    "traditions": [
+      {
+        "kk": "Үйлерді тазалап, гүлдермен және кумкватпен безендіру.",
+        "ru": "Уборка домов, украшение цветами и деревьями кумквата.",
+        "en": "Cleaning homes and decorating with flowers and kumquat trees."
+      },
+      {
+        "kk": "Дәстүрлі күріш бәліші — баньтьынг дайындау.",
+        "ru": "Приготовление традиционного рисового пирога баньтьынг.",
+        "en": "Preparing the traditional rice cake bánh chưng."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Vietnam National Authority of Tourism",
+        "url": "https://vietnam.travel/things-to-do/tet-tradition-reunion-taste/"
+      }
+    ],
+    "image": {
+      "path": "images/festivals/tet.webp",
+      "alt": {
+        "kk": "Тэт мерекесі",
+        "ru": "Праздник Тэт",
+        "en": "Tết celebration"
+      },
+      "source": "",
+      "license": "",
+      "author": "",
+      "licenseUrl": "",
+      "modified": true
+    }
+  },
+  {
+    "id": "songkran",
+    "region": "southeast-asia",
+    "months": [
+      4
+    ],
+    "coordinates": [
+      100,
+      15
+    ],
+    "name": {
+      "kk": "Сонгкран",
+      "ru": "Сонгкран",
+      "en": "Songkran"
+    },
+    "place": {
+      "kk": "Таиланд · Оңтүстік-Шығыс Азия",
+      "ru": "Таиланд · Юго-Восточная Азия",
+      "en": "Thailand · Southeast Asia"
+    },
+    "date": {
+      "kk": "13–15 сәуір",
+      "ru": "13–15 апреля",
+      "en": "13–15 April"
+    },
+    "short": {
+      "kk": "Су арқылы жаңару мен ізгі тілектер.",
+      "ru": "Обновление и добрые пожелания через воду.",
+      "en": "Water, renewal and wishes for good fortune."
+    },
+    "description": {
+      "kk": "Сонгкран — Таиландтың дәстүрлі жаңа жылы. Күріш жиналғаннан кейін, сәуірдің ортасында, адамдар отбасымен бас қосып, үлкендерге құрмет көрсетеді. Су тазалық пен жақсы тілекті білдіреді.",
+      "ru": "Сонгкран — традиционный тайский Новый год. В середине апреля, после сбора риса, люди собираются с семьёй и выражают уважение старшим. Вода символизирует очищение и благополучие.",
+      "en": "Songkran is the traditional Thai New Year. In mid-April, after the rice harvest, people reunite with family and pay respect to older adults. Water symbolises cleansing and good fortune."
+    },
+    "dateNote": {
+      "kk": "Әдетте 13–15 сәуірде өтеді. Кейбір қалалар мен қауымдастықтарда мереке ұзағырақ созылады.",
+      "ru": "Обычно отмечается 13–15 апреля. В отдельных городах и общинах празднование продолжается дольше.",
+      "en": "Usually celebrated on 13–15 April. Festivities may last longer in some cities and communities."
+    },
+    "traditions": [
+      {
+        "kk": "Үлкендердің қолына су құйып, ізгі тілек айту.",
+        "ru": "Омовение рук старших водой с добрыми пожеланиями.",
+        "en": "Pouring water over elders’ hands with good wishes."
+      },
+      {
+        "kk": "Будда бейнелерін жуу және достарға су шашу.",
+        "ru": "Омовение изображений Будды и обливание друзей водой.",
+        "en": "Bathing Buddha images and splashing water on friends."
+      }
+    ],
+    "sources": [
+      {
+        "name": "UNESCO",
+        "url": "https://ich.unesco.org/en/RL/songkran-in-thailand-traditional-thai-new-year-festival-01719"
+      }
+    ],
+    "image": {
+      "path": "images/festivals/songkran.webp",
+      "alt": {
+        "kk": "Сонгкран мерекесі",
+        "ru": "Праздник Сонгкран",
+        "en": "Songkran celebration"
+      },
+      "source": "",
+      "license": "",
+      "author": "",
+      "licenseUrl": "",
+      "modified": true
+    }
+  },
+  {
+    "id": "day-of-the-dead",
+    "region": "americas",
+    "months": [
+      10,
+      11
+    ],
+    "coordinates": [
+      -102,
+      24
+    ],
+    "name": {
+      "kk": "Өлілер күні",
+      "ru": "День мёртвых",
+      "en": "Day of the Dead"
+    },
+    "place": {
+      "kk": "Мексика · Америка",
+      "ru": "Мексика · Америка",
+      "en": "Mexico · The Americas"
+    },
+    "date": {
+      "kk": "1–2 қараша",
+      "ru": "1–2 ноября",
+      "en": "1–2 November"
+    },
+    "short": {
+      "kk": "Естеліктер, гүлдер және ұрпақтар байланысы.",
+      "ru": "Память, цветы и связь поколений.",
+      "en": "Remembrance, flowers and a bond across generations."
+    },
+    "description": {
+      "kk": "Мексикадағы бұл мереке қайтыс болған жақындарды еске алуға арналған. Отбасылар гүлдер, шамдар және сүйікті тағамдар арқылы олардың рухын құрметтеп, ұрпақтар арасындағы байланысты нығайтады.",
+      "ru": "Этот мексиканский праздник посвящён памяти умерших близких. Семьи чтят их с помощью цветов, свечей и любимых блюд, укрепляя связь между поколениями.",
+      "en": "This Mexican celebration honours loved ones who have died. Families remember them with flowers, candles and favourite foods, strengthening the bonds between generations."
+    },
+    "dateNote": {
+      "kk": "Негізгі күндері — 1–2 қараша. Жергілікті дәстүрлерге байланысты рәсімдер қазанның соңында басталуы мүмкін.",
+      "ru": "Основные дни — 1–2 ноября. В зависимости от местных традиций обряды могут начинаться в конце октября.",
+      "en": "The main dates are 1–2 November. Depending on local traditions, rituals may begin in late October."
+    },
+    "traditions": [
+      {
+        "kk": "Үйде гүлдер мен тағамдар қойылған еске алу алтарын жасау.",
+        "ru": "Создание домашних алтарей с цветами и угощениями.",
+        "en": "Creating home altars with flowers and food offerings."
+      },
+      {
+        "kk": "Зираттарға барып, жолдарды гүл күлтелерімен және шамдармен безендіру.",
+        "ru": "Посещение кладбищ, украшение дорожек лепестками и свечами.",
+        "en": "Visiting cemeteries and lining paths with petals and candles."
+      }
+    ],
+    "sources": [
+      {
+        "name": "UNESCO",
+        "url": "https://ich.unesco.org/en/RL/indigenous-festivity-dedicated-to-the-dead-00054"
+      }
+    ],
+    "image": {
+      "path": "images/festivals/day-of-the-dead.webp",
+      "alt": {
+        "kk": "Өлілер күні мерекесі",
+        "ru": "Праздник День мёртвых",
+        "en": "Day of the Dead celebration"
+      },
+      "source": "",
+      "license": "",
+      "author": "",
+      "licenseUrl": "",
+      "modified": true
+    }
+  }
+]

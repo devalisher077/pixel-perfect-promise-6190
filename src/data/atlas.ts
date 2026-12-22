@@ -8,7 +8,7 @@ export const festivals = rawFestivals;
 export const questions = rawQuestions;
 export const translations: Record<string, Text> = rawTranslations;
 export { months };
-export const regions = ['central-asia','south-asia','east-asia','southeast-asia','americas'];
+export const regions = ['central-asia','south-asia','east-asia','southeast-asia','eastern-europe','americas'];
 export type Festival = (typeof festivals)[number];
 export const assetUrl = (path: string) => `${import.meta.env.BASE_URL}${path.replace(/^\//, '')}`;
 export function filterFestivals(region?: string, month?: string) { return festivals.filter(f => (!region || region === 'all' || f.region === region) && (!month || month === 'all' || f.months.includes(Number(month)))); }

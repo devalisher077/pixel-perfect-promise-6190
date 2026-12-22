@@ -30,9 +30,9 @@
       "en": "A celebration of spring, renewal and togetherness."
     },
     "description": {
-      "kk": "Наурыз күн мен түннің теңелуімен байланысты жаңа жылдың басталуын білдіреді. Қазақстанда және Орталық Азияның көптеген елдерінде отбасылар мен қауымдастықтар бас қосып, жаңа маусымды қарсы алады.",
-      "ru": "Наурыз отмечает начало нового года, связанное с весенним равноденствием. В Казахстане и многих странах Центральной Азии семьи и общины встречают новый сезон вместе.",
-      "en": "Nauryz marks a new year associated with the spring equinox. In Kazakhstan and across Central Asia, families and communities come together to welcome a new season."
+      "kk": "Наурыз мейрамы — көктемгі күн мен түннің теңелуімен байланысты жаңару мерекесі. Қазақстанда бұл күндері жақындарына қонаққа барып, дастарқан жайып, бір-біріне жақсы тілек айтады. Қалалар мен ауылдарда киіз үйлер тігіліп, ән-күй мен ұлттық ойындар ұйымдастырылады. Наурыздың туыстас дәстүрлері Орталық Азияда және одан тыс жерлерде де сақталған.",
+      "ru": "Наурыз мейрамы — праздник весеннего обновления, связанный с равноденствием. В Казахстане в эти дни ходят в гости, накрывают дастархан и желают друг другу благополучия. В городах и сёлах ставят юрты, устраивают концерты и национальные игры. Родственные традиции Наурыза есть и у других народов Центральной Азии и за её пределами.",
+      "en": "Nauryz Meiramy is a spring festival associated with renewal and the equinox. In Kazakhstan, people visit friends and relatives, share a dastarkhan or festive spread, and exchange good wishes. Towns and villages put up yurts and organise concerts and traditional games. Related Nauryz traditions are also found across Central Asia and beyond."
     },
     "dateNote": {
       "kk": "Қазақстанда негізгі мереке 21–23 наурызда өтеді. Басқа елдердегі күндер мен дәстүрлер ерекшеленуі мүмкін.",
@@ -41,24 +41,28 @@
     },
     "traditions": [
       {
-        "kk": "Ортақ дастарқан жайып, қонақтарды қарсы алу.",
-        "ru": "Общий праздничный стол и гостеприимство.",
-        "en": "Sharing festive meals and welcoming guests."
+        "kk": "Қонақтарға дәстүр бойынша жеті құрамдастан дайындалатын наурыз көже ұсынады. Ортақ дастарқанға бауырсақ пен басқа да дәмдер қойылады.",
+        "ru": "Гостей угощают наурыз-коже — блюдом, которое традиционно готовят из семи компонентов. На общий дастархан ставят баурсаки и другие угощения.",
+        "en": "Guests are served nauryz kozhe, a festive soup traditionally made with seven ingredients. Baursaks and other treats are shared at the table."
       },
       {
-        "kk": "Ұлттық ойындар, музыка және қауымдастық мерекелері.",
-        "ru": "Национальные игры, музыка и общинные празднества.",
-        "en": "Traditional games, music and community celebrations."
+        "kk": "Мерекеде жұрт алтыбақан тебеді, күй тыңдайды және ұлттық ойындарды тамашалайды. Кейбір жиындарда ақындар айтысы өтеді.",
+        "ru": "На гуляньях качаются на алтыбакане — традиционных качелях, слушают кюи и смотрят национальные игры. В праздничную программу иногда включают айтыс — состязание поэтов-импровизаторов.",
+        "en": "Festivities can include riding the altybakan, a traditional swing, listening to instrumental kui music, and watching traditional games. Some programmes also feature aitys, a competition in improvised verse."
       }
     ],
     "sources": [
       {
-        "name": "UNESCO",
-        "url": "https://ich.unesco.org/en/RL/nawrouz-novruz-nowrouz-nowrouz-nawrouz-nauryz-nooruz-nowruz-navruz-nevruz-nowruz-navruz-02097"
+        "name": "UNESCO · Nauryz / Nowruz",
+        "url": "https://ich.unesco.org/en/RL/nowruz-novruz-nowrouz-nooruz-navruz-nauryz-nevruz-02097"
       },
       {
-        "name": "Қазақстан Үкіметі · Government of Kazakhstan",
-        "url": "https://www.gov.kz/article/33969?lang=en"
+        "name": "Қазақстан мәдениеті · Culture of Kazakhstan",
+        "url": "https://www.gov.kz/article/64578?lang=en"
+      },
+      {
+        "name": "Қазақстан Үкіметі · Наурыз мейрамы",
+        "url": "https://www.gov.kz/memleket/entities/mfa-thailand/press/news/details/733346?lang=en"
       }
     ],
     "image": {
@@ -73,6 +77,82 @@
       "author": "Graphique38",
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
       "modified": true
+    },
+    "gallery": [
+      {
+        "path": "images/festivals/nauryz/altybakan.webp",
+        "alt": {
+          "kk": "Ұлттық киім киген екі адам алтыбақан теуіп тұр",
+          "ru": "Двое участников в национальной одежде на качелях алтыбакан",
+          "en": "Two people in traditional clothing on an altybakan swing"
+        },
+        "width": 640,
+        "height": 426
+      },
+      {
+        "path": "images/festivals/nauryz/celebration-yurt.webp",
+        "alt": {
+          "kk": "Киіз үйдің алдында ұлттық киім киген өнерпаздар мен бесік",
+          "ru": "Участники в национальной одежде и бесик возле юрты",
+          "en": "Performers in traditional clothing and a cradle in front of a yurt"
+        },
+        "width": 640,
+        "height": 387
+      },
+      {
+        "path": "images/festivals/nauryz/mountain-dastarkhan.webp",
+        "alt": {
+          "kk": "Таулы алқапта дастарқан басына жиналған адамдар",
+          "ru": "Люди собрались за дастарханом в горной долине",
+          "en": "People gather around a dastarkhan in a mountain valley"
+        },
+        "width": 736,
+        "height": 736,
+        "author": "National Geographic Kazakhstan"
+      },
+      {
+        "path": "images/festivals/nauryz/traditional-dress.webp",
+        "alt": {
+          "kk": "Ұлттық киім киген екі әйел, бірінің қолында түтін шыққан ағаш тостаған бар",
+          "ru": "Две женщины в национальной одежде, одна держит дымящуюся деревянную чашу",
+          "en": "Two women in traditional clothing, one holding a smoking wooden bowl"
+        },
+        "width": 736,
+        "height": 920
+      },
+      {
+        "path": "images/festivals/nauryz/shanyrak.webp",
+        "alt": {
+          "kk": "Киіз үйдің ішінен көрінетін шаңырақ пен оюлы баулар",
+          "ru": "Шанырак и узорные ленты внутри юрты",
+          "en": "The shanyrak roof ring and patterned ribbons inside a yurt"
+        },
+        "width": 720,
+        "height": 1280
+      },
+      {
+        "path": "images/festivals/nauryz/baursaks-and-dastarkhan.webp",
+        "alt": {
+          "kk": "Бауырсақ пен тәттілер қойылған дастарқан, артында домбыралар ілулі тұр",
+          "ru": "Дастархан с баурсаками и сладостями на фоне домбр и ковров",
+          "en": "A dastarkhan with baursaks and sweets in front of dombyras and patterned carpets"
+        },
+        "width": 736,
+        "height": 1104
+      }
+    ],
+    "model": {
+      "path": "models/festivals/nauryz.glb",
+      "name": {
+        "kk": "Қазақтың киіз үйі",
+        "ru": "Казахская юрта",
+        "en": "Kazakh yurt"
+      },
+      "description": {
+        "kk": "Шаңырағы, киіз жабуы және өрнекті есігі бар дәстүрлі баспана.",
+        "ru": "Традиционное жилище с шаныраком, войлочным покрытием и узорной дверью.",
+        "en": "A traditional dwelling with a shanyrak roof ring, felt covering and a decorated door."
+      }
     }
   },
   {
@@ -146,6 +226,19 @@
       "author": "Anand",
       "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
       "modified": true
+    },
+    "model": {
+      "path": "models/festivals/diwali.glb",
+      "name": {
+        "kk": "Дия шамы",
+        "ru": "Светильник дия",
+        "en": "Diya lamp"
+      },
+      "description": {
+        "kk": "Дивали кезінде жағылатын дәстүрлі саз майшам.",
+        "ru": "Глиняный масляный светильник, который зажигают на Дивали.",
+        "en": "A clay oil lamp lit during Diwali."
+      }
     }
   },
   {
@@ -192,20 +285,28 @@
     },
     "traditions": [
       {
-        "kk": "Гүлдеген ағаштардың астында отбасылық пикник жасау.",
-        "ru": "Пикники с близкими под цветущими деревьями.",
-        "en": "Picnicking with family and friends beneath the blossoms."
+        "kk": "Сакураның астында отбасы және достармен бірге пикникке жиналады. Көктемгі тәттінің бірі — таяқшаға тізілген үш түсті күріш домалақтары, ханами данго.",
+        "ru": "Под цветущей сакурой устраивают пикники с близкими. Одно из весенних угощений — ханами-данго, три разноцветных рисовых шарика на шпажке.",
+        "en": "Family and friends picnic beneath the blossoms. One spring treat is hanami dango, three colourful rice dumplings on a skewer."
       },
       {
-        "kk": "Сакураны тамашалап, саябақтарда серуендеу.",
-        "ru": "Прогулки по паркам и любование сакурой.",
-        "en": "Walking through parks and admiring the cherry blossoms."
+        "kk": "Кейбір саябақтар мен өзен жағалауларында гүлдеген ағаштарға кешкі жарық түсіреді. Түнгі сакураны тамашалауды ёдзакура деп атайды.",
+        "ru": "В некоторых парках и на набережных сакуру подсвечивают после заката. Любование ночной сакурой называют ёдзакура.",
+        "en": "In some parks and along rivers, cherry trees are lit after sunset. Nighttime cherry blossom viewing is known as yozakura."
       }
     ],
     "sources": [
       {
         "name": "Japan National Tourism Organization",
         "url": "https://www.japan.travel/en/au/story/9-spectacular-places-see-stunning-cherry-blossoms/"
+      },
+      {
+        "name": "JNTO · Hanami and Yozakura",
+        "url": "https://www.japan.travel/en/sg/story/time-japans-favourite-spring-activity-hanami-manners-and-what-br/"
+      },
+      {
+        "name": "JNTO · Hanami Dango",
+        "url": "https://www.japan.travel/en/sg/guide/sakura-flavoured-sweets-spring/"
       }
     ],
     "image": {
@@ -220,6 +321,71 @@
       "author": "Japanexperterna.se",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
       "modified": true
+    },
+    "gallery": [
+      {
+        "path": "images/festivals/hanami/picnic-and-dango.webp",
+        "alt": {
+          "kk": "Сакура астында үш түсті данго ұстап отырған пикникке қатысушылар",
+          "ru": "Участницы пикника держат трёхцветные данго под цветущей сакурой",
+          "en": "Picnic guests holding three-colour dango beneath cherry blossoms"
+        },
+        "width": 736,
+        "height": 853
+      },
+      {
+        "path": "images/festivals/hanami/illuminated-blossoms.webp",
+        "alt": {
+          "kk": "Кешкі жарық түскен сакура бұтақтары су арнасының үстінде",
+          "ru": "Подсвеченные ветви сакуры над каналом вечером",
+          "en": "Illuminated cherry blossom branches over a canal in the evening"
+        },
+        "width": 736,
+        "height": 981
+      },
+      {
+        "path": "images/festivals/hanami/stage-performance.webp",
+        "alt": {
+          "kk": "Сакура гүлдерімен безендірілген сахнада кимоно киген әртістер",
+          "ru": "Артистки в кимоно на сцене, украшенной цветами сакуры",
+          "en": "Performers in kimono on a cherry blossom-themed stage"
+        },
+        "width": 641,
+        "height": 441
+      },
+      {
+        "path": "images/festivals/hanami/japanese-table.webp",
+        "alt": {
+          "kk": "Жапон тағамдары мен өрнекті ыдыстар қойылған дастарқан",
+          "ru": "Накрытый стол с японскими блюдами и узорной посудой",
+          "en": "A table set with Japanese dishes and patterned tableware"
+        },
+        "width": 736,
+        "height": 981
+      },
+      {
+        "path": "images/festivals/hanami/cherry-blossom-picnic.webp",
+        "alt": {
+          "kk": "Гүлдеген сакураның астындағы пикник себеті мен төсеніш",
+          "ru": "Корзина для пикника и плед под цветущей сакурой",
+          "en": "A picnic basket and blanket beneath a cherry tree in bloom"
+        },
+        "width": 736,
+        "height": 1104
+      }
+    ],
+    "model": {
+      "path": "models/festivals/hanami.glb",
+      "name": {
+        "kk": "Гүлдеген сакура",
+        "ru": "Ветка сакуры",
+        "en": "Cherry blossom branch"
+      },
+      "description": {
+        "kk": "Ханами кезінде тамашалайтын көктемгі сакура гүлдері.",
+        "ru": "Весенние цветы сакуры, которыми любуются во время ханами.",
+        "en": "The spring cherry blossoms people gather to admire during hanami."
+      }
     }
   },
   {
@@ -293,6 +459,19 @@
       "author": "trungydang",
       "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
       "modified": true
+    },
+    "model": {
+      "path": "models/festivals/tet.glb",
+      "name": {
+        "kk": "Баньтьынг",
+        "ru": "Баньтьынг",
+        "en": "Bánh chưng"
+      },
+      "description": {
+        "kk": "Тэт мерекесіне арнап жапыраққа орап дайындайтын төртбұрышты күріш тағамы.",
+        "ru": "Квадратное блюдо из клейкого риса, которое к Тэту заворачивают в листья.",
+        "en": "A square sticky-rice cake wrapped in leaves for Tết."
+      }
     }
   },
   {
@@ -326,31 +505,39 @@
       "en": "Water, renewal and wishes for good fortune."
     },
     "description": {
-      "kk": "Сонгкран — Таиландтың дәстүрлі жаңа жылы. Күріш жиналғаннан кейін, сәуірдің ортасында, адамдар отбасымен бас қосып, үлкендерге құрмет көрсетеді. Су тазалық пен жақсы тілекті білдіреді.",
-      "ru": "Сонгкран — традиционный тайский Новый год. В середине апреля, после сбора риса, люди собираются с семьёй и выражают уважение старшим. Вода символизирует очищение и благополучие.",
-      "en": "Songkran is the traditional Thai New Year. In mid-April, after the rice harvest, people reunite with family and pay respect to older adults. Water symbolises cleansing and good fortune."
+      "kk": "Сонгкран (สงกรานต์) — Таиландтың дәстүрлі Жаңа жылы. Бұл күндері отбасылар бас қосып, үлкендерге құрмет көрсетеді және ғибадатханаға барады. Су тазаруды, құрметті және жаңа жылға сәттілік тілеуді білдіреді. 2023 жылы ЮНЕСКО Таиландтағы Сонгкран мерекесін адамзаттың материалдық емес мәдени мұрасының репрезентативтік тізіміне енгізді.",
+      "ru": "Сонгкран (สงกรานต์) — традиционный тайский Новый год. В эти дни семьи собираются вместе, выражают уважение старшим и посещают храмы. Вода символизирует очищение, почтение и пожелание удачи в новом году. В 2023 году ЮНЕСКО включила Сонгкран в Таиланде в Репрезентативный список нематериального культурного наследия человечества.",
+      "en": "Songkran (สงกรานต์) is the traditional Thai New Year. Families reunite, pay respect to elders and visit temples. Water represents cleansing, respect and good wishes for the year ahead. In 2023 UNESCO inscribed Songkran in Thailand on the Representative List of the Intangible Cultural Heritage of Humanity."
     },
     "dateNote": {
-      "kk": "Әдетте 13–15 сәуірде өтеді. Кейбір қалалар мен қауымдастықтарда мереке ұзағырақ созылады.",
-      "ru": "Обычно отмечается 13–15 апреля. В отдельных городах и общинах празднование продолжается дольше.",
-      "en": "Usually celebrated on 13–15 April. Festivities may last longer in some cities and communities."
+      "kk": "Сонгкранның негізгі күндері — 13–15 сәуір. Кейбір қалаларда жергілікті мерекелік шаралар ертерек басталады немесе ұзағырақ жалғасады.",
+      "ru": "Основные дни Сонгкрана — 13–15 апреля. В отдельных городах местные торжества могут начинаться раньше или продолжаться дольше.",
+      "en": "The main dates are 13–15 April. Local festivities may start earlier or last longer in some places."
     },
     "traditions": [
       {
-        "kk": "Үлкендердің қолына су құйып, ізгі тілек айту.",
-        "ru": "Омовение рук старших водой с добрыми пожеланиями.",
-        "en": "Pouring water over elders’ hands with good wishes."
+        "kk": "Ғибадатханаларда Будда мүсіндеріне хош иісті су құяды. Отбасының жастары үлкендерге құрмет көрсетіп, жаңа жылға бата сұрайды.",
+        "ru": "В храмах омывают изображения Будды ароматной водой. Младшие члены семьи выражают уважение старшим и просят благословения на новый год.",
+        "en": "At temples, people pour scented water over Buddha images. Younger family members pay respect to their elders and ask for blessings for the new year."
       },
       {
-        "kk": "Будда бейнелерін жуу және достарға су шашу.",
-        "ru": "Омовение изображений Будды и обливание друзей водой.",
-        "en": "Bathing Buddha images and splashing water on friends."
+        "kk": "Көптеген қалаларда адамдар көшеде бір-біріне су шашып, мерекелік ойындарға қатысады. Бангкоктағы Силом көшесі — осындай мереке өтетін белгілі орындардың бірі.",
+        "ru": "Во многих городах устраивают уличные обливания. Одно из известных мест таких гуляний — улица Силом в Бангкоке.",
+        "en": "Many towns and cities celebrate with public water-splashing. Silom Road in Bangkok is one well-known gathering place."
       }
     ],
     "sources": [
       {
-        "name": "UNESCO",
-        "url": "https://ich.unesco.org/en/RL/songkran-in-thailand-traditional-thai-new-year-festival-01719"
+        "name": "UNESCO · Songkran",
+        "url": "https://ich.unesco.org/en/decisions/18.COM/8.B.10"
+      },
+      {
+        "name": "Tourism Authority of Thailand · Songkran",
+        "url": "https://www.tatnews.org/2021/03/thailands-songkran-festival-its-origins-history-and-modern-day-observance/"
+      },
+      {
+        "name": "Tourism Authority of Thailand · Thailand in April",
+        "url": "https://www.tourismthailand.org/Articles/thailand-april"
       }
     ],
     "image": {
@@ -365,6 +552,102 @@
       "author": "PhiPhiUbon",
       "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "modified": true
+    },
+    "gallery": [
+      {
+        "path": "images/festivals/songkran/buddha-water-ritual.webp",
+        "alt": {
+          "kk": "Гүлдермен безендірілген Будда мүсініне тостағаннан су құйып жатыр",
+          "ru": "Из чаши льют воду на статую Будды, украшенную цветами",
+          "en": "Water is poured from a bowl over a Buddha statue decorated with flowers"
+        },
+        "width": 644,
+        "height": 430
+      },
+      {
+        "path": "images/festivals/songkran/flower-garland.webp",
+        "alt": {
+          "kk": "Алтын түсті тостағаннан гүл алқасының үстіне су құйып жатыр",
+          "ru": "Из золотистой чаши льют воду на цветочную гирлянду",
+          "en": "Water is poured from a golden bowl over a flower garland"
+        },
+        "width": 663,
+        "height": 1024
+      },
+      {
+        "path": "images/festivals/songkran/temple-water-splash.webp",
+        "alt": {
+          "kk": "Дәстүрлі киім киген адамдар ғибадатхана ауласында бір-біріне су шашып жатыр",
+          "ru": "Участники в традиционной одежде обливают друг друга водой во дворе храма",
+          "en": "People in traditional clothing splash water in a temple courtyard"
+        },
+        "width": 736,
+        "height": 552
+      },
+      {
+        "path": "images/festivals/songkran/group-water-play.webp",
+        "alt": {
+          "kk": "Алаңға жиналған адамдар бір-біріне су шашып жатыр",
+          "ru": "Участники водных игр обливают друг друга на площади",
+          "en": "A crowd on a square splashes water during a group celebration"
+        },
+        "width": 736,
+        "height": 487
+      },
+      {
+        "path": "images/festivals/songkran/traditional-dress.webp",
+        "alt": {
+          "kk": "Дәстүрлі киім киген адамдар тостағандармен су шашып жатыр",
+          "ru": "Люди в традиционной одежде брызгают водой из чаш",
+          "en": "People in traditional dress splash water from bowls"
+        },
+        "width": 736,
+        "height": 761
+      },
+      {
+        "path": "images/festivals/songkran/street-water-play.webp",
+        "alt": {
+          "kk": "Мерекеге жиналған адамдар көшеде су тапаншаларымен ойнап жүр",
+          "ru": "Участники праздника с водяными пистолетами на городской улице",
+          "en": "Festival-goers with water pistols on a city street"
+        },
+        "width": 736,
+        "height": 920
+      },
+      {
+        "path": "images/festivals/songkran/festival-banners.webp",
+        "alt": {
+          "kk": "Түрлі түсті ұзын жалаулардың алдында тостаған ұстаған дәстүрлі киімдегі адамдар",
+          "ru": "Участницы в традиционной одежде с чашами перед высокими цветными флагами",
+          "en": "Participants in traditional dress hold bowls in front of tall, colourful banners"
+        },
+        "width": 736,
+        "height": 1104
+      },
+      {
+        "path": "images/festivals/songkran/bangkok-silom-road.webp",
+        "alt": {
+          "kk": "Бангкоктағы Силом көшесінде Сонгкран кезіндегі су ойындары",
+          "ru": "Водные игры на улице Силом в Бангкоке во время Сонгкрана",
+          "en": "Songkran water festivities on Silom Road in Bangkok"
+        },
+        "width": 736,
+        "height": 1103,
+        "author": "Amazing Thailand / TAT Media Stocks"
+      }
+    ],
+    "model": {
+      "path": "models/festivals/songkran.glb",
+      "name": {
+        "kk": "Сонгкран тостағаны",
+        "ru": "Чаша для Сонгкрана",
+        "en": "Songkran water bowl"
+      },
+      "description": {
+        "kk": "Жаңа жылда құрмет білдіру рәсімдеріне арналған су құйылған тостаған.",
+        "ru": "Чаша с водой для новогодних обрядов, которыми выражают уважение.",
+        "en": "A bowl of water for New Year rituals that express respect."
+      }
     }
   },
   {
@@ -438,6 +721,731 @@
       "author": "Maricelafi",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
       "modified": true
+    },
+    "model": {
+      "path": "models/festivals/day-of-the-dead.glb",
+      "name": {
+        "kk": "Қанттан жасалған бас сүйек",
+        "ru": "Сахарный череп",
+        "en": "Sugar skull"
+      },
+      "description": {
+        "kk": "Мексикадағы Өлілер күніне тән гүл өрнекті калавера.",
+        "ru": "Калавера с цветочным узором, один из символов Дня мёртвых в Мексике.",
+        "en": "A floral calavera, one of the symbols of the Day of the Dead in Mexico."
+      }
+    }
+  },
+  {
+    "id": "chuseok",
+    "region": "east-asia",
+    "months": [
+      9,
+      10
+    ],
+    "coordinates": [
+      127.8,
+      36.5
+    ],
+    "name": {
+      "kk": "Чусок",
+      "ru": "Чусок",
+      "en": "Chuseok"
+    },
+    "place": {
+      "kk": "Оңтүстік Корея · Шығыс Азия",
+      "ru": "Южная Корея · Восточная Азия",
+      "en": "South Korea · East Asia"
+    },
+    "date": {
+      "kk": "Қыркүйек немесе қазан",
+      "ru": "Сентябрь или октябрь",
+      "en": "September or October"
+    },
+    "short": {
+      "kk": "Күзгі егін мен отбасы басқосуына арналған корей мерекесі.",
+      "ru": "Корейский праздник осеннего урожая и семейных встреч.",
+      "en": "A Korean holiday that brings families together to celebrate the autumn harvest."
+    },
+    "description": {
+      "kk": "Чусок (추석), Хангауи деп те аталады, Кореяның басты дәстүрлі мерекелерінің бірі. Оңтүстік Кореяда көп адам туған жеріне барып, отбасымен бас қосады. Бұл күні күзгі егіннің берекесіне ризашылық білдіріп, ата-бабаларын еске алады.",
+      "ru": "Чусок (추석), также известный как Хангауи, — один из главных традиционных праздников Кореи. В Южной Корее многие приезжают в родные места, чтобы встретиться с семьёй. В этот день благодарят за осенний урожай и чтят память предков.",
+      "en": "Chuseok (추석), also called Hangawi, is one of Korea’s major traditional holidays. Many people in South Korea travel to their hometowns to reunite with family. It is a time to give thanks for the autumn harvest and honour ancestors."
+    },
+    "dateNote": {
+      "kk": "Чусок ай күнтізбесі бойынша сегізінші айдың 15-күні атап өтіледі. Сондықтан күнтізбедегі күні жыл сайын өзгеріп, әдетте қыркүйекке немесе қазанға келеді.",
+      "ru": "Чусок отмечают на 15-й день восьмого месяца по лунному календарю. По григорианскому календарю дата меняется каждый год и обычно приходится на сентябрь или октябрь.",
+      "en": "Chuseok falls on the 15th day of the eighth lunar month. Its Gregorian date changes each year and usually falls in September or October."
+    },
+    "traditions": [
+      {
+        "kk": "Чхаре (차례) — ата-бабаларды еске алу рәсімі. Кей отбасылар дастарқанға тағам қойып, құрмет белгісі ретінде иіледі. Ата-бабаларының қабіріне бару дәстүрі сонмё (성묘) деп аталады.",
+        "ru": "Чхаре (차례) — обряд почитания предков. В некоторых семьях накрывают ритуальный стол и кланяются в знак уважения. Посещение могил предков называют сонмё (성묘).",
+        "en": "Charye (차례) is a memorial rite. Some families set out offerings and bow in honour of their ancestors. Visiting family graves is a related custom called seongmyo (성묘)."
+      },
+      {
+        "kk": "Отбасылар сонпхён (송편) дайындайды. Бұл күріш ұнынан жасалатын жарты ай пішінді тағам. Салмасына күнжіт, бұршақ немесе талшын салуға болады.",
+        "ru": "Семьи готовят сонпхён (송편) — рисовые лепёшки в форме полумесяца. Для начинки используют, например, кунжут, бобы или каштаны.",
+        "en": "Families make songpyeon (송편), half-moon rice cakes that can be filled with sesame seeds, beans or chestnuts."
+      }
+    ],
+    "sources": [
+      {
+        "name": "VISITKOREA · Chuseok",
+        "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=231314"
+      },
+      {
+        "name": "VISITKOREA · Korean Holidays",
+        "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?menuSn=1001&vcontsId=1566965"
+      }
+    ],
+    "image": {
+      "path": "images/festivals/chuseok/festival-table.webp",
+      "alt": {
+        "kk": "Ханбок киген отбасы тағамдар қойылған дәстүрлі дастарқан жанында",
+        "ru": "Семья в ханбоках возле традиционного стола с угощениями",
+        "en": "Family in hanbok beside a traditional table laden with food"
+      },
+      "width": 735,
+      "height": 477
+    },
+    "gallery": [
+      {
+        "path": "images/festivals/chuseok/family-bow.webp",
+        "alt": {
+          "kk": "Отбасы мүшелері рәсім дастарқанының алдында иіліп сәлем беріп жатыр",
+          "ru": "Члены семьи кланяются перед ритуальным столом",
+          "en": "Family members bow in front of a ceremonial table"
+        },
+        "width": 736,
+        "height": 490
+      },
+      {
+        "path": "images/festivals/chuseok/outdoor-table.webp",
+        "alt": {
+          "kk": "Ашық ауада тағамдар қойылған дастарқанның жанына жиналған адамдар",
+          "ru": "Люди собрались вокруг стола с угощениями на открытом воздухе",
+          "en": "People gather around a table of food outdoors"
+        },
+        "width": 623,
+        "height": 467
+      },
+      {
+        "path": "images/festivals/chuseok/rice-cakes.webp",
+        "alt": {
+          "kk": "Күнжіт салмасы көрінетін түрлі түсті күріш тәттілері",
+          "ru": "Разноцветные рисовые сладости с кунжутной начинкой",
+          "en": "Colourful rice cakes with sesame filling"
+        },
+        "width": 736,
+        "height": 736
+      },
+      {
+        "path": "images/festivals/chuseok/ancestor-rite.webp",
+        "alt": {
+          "kk": "Дәстүрлі киім киген адамдар рәсім дастарқанының алдында иіліп сәлем беріп жатыр",
+          "ru": "Участники в традиционной одежде кланяются перед ритуальным столом",
+          "en": "Participants in traditional dress bow before a ceremonial table"
+        },
+        "width": 735,
+        "height": 494,
+        "author": "Yonhap News"
+      },
+      {
+        "path": "images/festivals/chuseok/family-game.webp",
+        "alt": {
+          "kk": "Ханбок киген отбасы тақта мен таяқшалармен ойын ойнап отыр",
+          "ru": "Семья в ханбоках играет с доской и палочками",
+          "en": "Family in hanbok playing a game with a board and sticks"
+        },
+        "width": 736,
+        "height": 552
+      }
+    ],
+    "model": {
+      "path": "models/festivals/chuseok.glb",
+      "name": {
+        "kk": "Сонпхён",
+        "ru": "Сонпхён",
+        "en": "Songpyeon"
+      },
+      "description": {
+        "kk": "Чусокқа арнап дайындалатын жарты ай пішінді күріш тәттілері.",
+        "ru": "Рисовое угощение в форме полумесяца, которое готовят на Чусок.",
+        "en": "Half-moon rice cakes prepared for Chuseok."
+      }
+    }
+  },
+  {
+    "id": "ivan-kupala",
+    "region": "eastern-europe",
+    "months": [
+      6,
+      7
+    ],
+    "coordinates": [
+      30.52,
+      50.45
+    ],
+    "name": {
+      "kk": "Иван Купала",
+      "ru": "Иван Купала",
+      "en": "Ivan Kupala"
+    },
+    "place": {
+      "kk": "Украина, Беларусь, Ресей · Шығыс Еуропа",
+      "ru": "Украина, Беларусь, Россия · Восточная Европа",
+      "en": "Ukraine, Belarus, Russia · Eastern Europe"
+    },
+    "date": {
+      "kk": "Маусым–шілде",
+      "ru": "Июнь — июль",
+      "en": "June–July"
+    },
+    "short": {
+      "kk": "Жазғы күн тоқырауымен байланысты шығыс славян халықтарының мерекесі.",
+      "ru": "Восточнославянский летний праздник, связанный с солнцестоянием.",
+      "en": "An East Slavic midsummer celebration linked to the summer solstice."
+    },
+    "description": {
+      "kk": "Иван Купала — Украина, Беларусь және Ресей халықтарында өзіндік атаулары мен салттары бар дәстүрлі мереке. Жазғы күн тоқырауымен байланысты көне дәстүрлер кейін Шомылдыру рәсімін жасаушы Жақияның туған күнімен ұштасқан. Мереке фольклорында су, от пен дала гүлдері жиі кездеседі. Аңыз бойынша, осы түні қырықжапырақ гүлдейді.",
+      "ru": "Иван Купала — народный праздник с местными названиями и обычаями в Украине, Беларуси и России. Обряды, связанные с летним солнцестоянием, со временем переплелись с празднованием Рождества Иоанна Крестителя. В купальском фольклоре важное место занимают вода, огонь и полевые цветы. По преданию, в эту ночь расцветает папоротник.",
+      "en": "Ivan Kupala is a folk holiday with local names and customs in Ukraine, Belarus and Russia. Traditions associated with the summer solstice later became intertwined with the feast of the Nativity of John the Baptist. Water, fire and wildflowers recur in Kupala folklore. A legend says that a fern flowers on Kupala Night."
+    },
+    "dateNote": {
+      "kk": "Ескі күнтізбе дәстүрін ұстанатын жерлерде мерекені қазіргі күнтізбе бойынша 6 шілдеден 7 шілдеге қараған түні атап өтеді. Кейбір мерекелік шаралар маусымда, жазғы күн тоқырауы кезінде өтеді.",
+      "ru": "По старостильной традиции праздник приходится на ночь с 6 на 7 июля по современному календарю. Некоторые современные гулянья проходят в июне, около летнего солнцестояния.",
+      "en": "Where the old-calendar tradition is followed, the celebration falls on the night of 6–7 July on the modern calendar. Some gatherings take place in June around the summer solstice."
+    },
+    "traditions": [
+      {
+        "kk": "Дала гүлдерінен гүлтәж тоқып, кей өңірлерде оны өзенге жіберген. Гүлтәждің судағы қозғалысына қарап, болашақты болжаған.",
+        "ru": "Из полевых цветов плели венки. В некоторых местностях их пускали по реке и гадали по тому, как венок плывёт.",
+        "en": "People wove wreaths from wildflowers. In some places they floated them on a river and read their fortunes from the way the wreaths drifted."
+      },
+      {
+        "kk": "Кешкі басқосуларда алау маңында ән айтып, шеңбер құрып билеген. Алаудан секіру де халықтық сипаттамаларда кездесетін ғұрып болған.",
+        "ru": "Вечером у костров пели песни и водили хороводы. В описаниях праздника также встречаются обрядовые прыжки через огонь.",
+        "en": "At evening gatherings people sang and danced in circles around bonfires. Accounts of the holiday also describe ritual leaps over the fire."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Internet Encyclopedia of Ukraine · Kupalo",
+        "url": "https://www.encyclopediaofukraine.com/pages%5CK%5CU%5CKupalofestival.htm"
+      },
+      {
+        "name": "Енциклопедія Сучасної України · Івана Купала",
+        "url": "https://esu.com.ua/pdf/file/14130.pdf"
+      },
+      {
+        "name": "South Ural State University · Ivan Kupala",
+        "url": "https://www.susu.ru/en/node/513253/"
+      },
+      {
+        "name": "RFE/RL · Ivana-Kupala in Belarus",
+        "url": "https://www.rferl.org/a/ivana-kupala-in-belarus-a-folk-celebration/30711650.html"
+      },
+      {
+        "name": "AP News · Midsummer in Ukraine",
+        "url": "https://apnews.com/article/ukraine-midsummer-festival-war-3d56f875d4cbc3365532152de0f72e68"
+      }
+    ],
+    "image": {
+      "path": "images/festivals/ivan-kupala/wreaths-on-the-river.webp",
+      "alt": {
+        "kk": "Кешкі өзенге шам жағылған гүлтәждерді жіберіп жатқан адамдар",
+        "ru": "Люди пускают по вечерней реке цветочные венки со свечами",
+        "en": "People release flower wreaths with candles onto a river at dusk"
+      },
+      "width": 600,
+      "height": 434
+    },
+    "gallery": [
+      {
+        "path": "images/festivals/ivan-kupala/bonfire-leap.webp",
+        "alt": {
+          "kk": "Мерекеге қатысқан екі адам қол ұстасып алаудан секіріп жатыр",
+          "ru": "Двое участников праздника прыгают через костёр, держась за руки",
+          "en": "Two festival participants hold hands as they leap over a bonfire"
+        },
+        "width": 735,
+        "height": 490
+      },
+      {
+        "path": "images/festivals/ivan-kupala/painted-procession.webp",
+        "alt": {
+          "kk": "Кескіндемеде алау ұстаған адамдардың ағаш көпірден өтіп бара жатқаны бейнеленген",
+          "ru": "На картине изображено шествие с факелом по деревянному мосту",
+          "en": "A painting of a torchlit procession crossing a wooden bridge"
+        },
+        "width": 736,
+        "height": 385
+      },
+      {
+        "path": "images/festivals/ivan-kupala/bonfire-circle.webp",
+        "alt": {
+          "kk": "Адамдар көгалдағы алаудың айналасына қол ұстасып шеңбер құрып тұр",
+          "ru": "Люди держатся за руки и стоят в кругу вокруг костра на поляне",
+          "en": "People hold hands in a circle around a bonfire in a meadow"
+        },
+        "width": 604,
+        "height": 403
+      },
+      {
+        "path": "images/festivals/ivan-kupala/wreaths-at-night.webp",
+        "alt": {
+          "kk": "Іңірде су бетінде шам жағылған гүлтәждер қалқып жүр",
+          "ru": "В сумерках по воде плывут венки с зажжёнными свечами",
+          "en": "Wreaths with lit candles float on the water at twilight"
+        },
+        "width": 720,
+        "height": 1280
+      },
+      {
+        "path": "images/festivals/ivan-kupala/firelight.webp",
+        "alt": {
+          "kk": "Алау алдында қол ұстасқан екі адамның сұлбасы",
+          "ru": "Силуэты двух людей, держащихся за руки перед костром",
+          "en": "Silhouettes of two people holding hands in front of a bonfire"
+        },
+        "width": 600,
+        "height": 822
+      },
+      {
+        "path": "images/festivals/ivan-kupala/candles-and-bread.webp",
+        "alt": {
+          "kk": "Дастарқан үстіндегі нан, бидай масақтары мен шырақтар",
+          "ru": "Хлеб, колосья и свечи на накрытом столе",
+          "en": "Bread, wheat stalks and candles on a set table"
+        },
+        "width": 736,
+        "height": 909
+      },
+      {
+        "path": "images/festivals/ivan-kupala/outdoor-table.webp",
+        "alt": {
+          "kk": "Ағаштардың көлеңкесіндегі үстелде тағамдар мен дала шөптері тұр",
+          "ru": "Угощения и полевые травы на столе в тени деревьев",
+          "en": "Food and wild grasses on a table in the shade of trees"
+        },
+        "width": 736,
+        "height": 1104
+      }
+    ],
+    "model": {
+      "path": "models/festivals/ivan-kupala.glb",
+      "name": {
+        "kk": "Купала гүлтәжі",
+        "ru": "Купальский венок",
+        "en": "Kupala wreath"
+      },
+      "description": {
+        "kk": "Иван Купалада дала гүлдерінен тоқылатын гүлтәж.",
+        "ru": "Венок из полевых цветов, который плетут на Ивана Купалу.",
+        "en": "A wreath woven from wildflowers for Kupala Night."
+      }
+    }
+  },
+  {
+    "id": "holi",
+    "region": "south-asia",
+    "months": [
+      2,
+      3
+    ],
+    "coordinates": [
+      77.67,
+      27.49
+    ],
+    "name": {
+      "kk": "Холи",
+      "ru": "Холи",
+      "en": "Holi"
+    },
+    "place": {
+      "kk": "Үндістан · Оңтүстік Азия",
+      "ru": "Индия · Южная Азия",
+      "en": "India · South Asia"
+    },
+    "date": {
+      "kk": "Ақпанның соңы немесе наурыз",
+      "ru": "Конец февраля или март",
+      "en": "Late February or March"
+    },
+    "short": {
+      "kk": "Көктемнің келуін қарсы алатын үнді бояулар мерекесі.",
+      "ru": "Индийский праздник красок, которым встречают весну.",
+      "en": "An Indian festival of colours that welcomes spring."
+    },
+    "description": {
+      "kk": "Холи (होली) — көктемнің келуін атап өтетін индуизм мерекесі. Үндістанның әр өңірінде оны өзіндік салтпен қарсы алады. Бір аңыз Прахладаның жалыннан аман қалғаны туралы. Тағы бір аңызда Кришна мен Радха бір-біріне бояу жағады. Мерекеде отбасылар мен достар бас қосып, тәтті тағамдардан дәм татады.",
+      "ru": "Холи (होली) — индуистский праздник прихода весны. В разных регионах Индии его отмечают по-своему. Один из мифов рассказывает о Прахладе, пережившем испытание огнём. Другое предание связывает обычай играть с красками с Кришной и Радхой. В праздничные дни близкие собираются вместе и угощают друг друга сладостями.",
+      "en": "Holi (होली) is a Hindu festival that welcomes spring. Traditions vary across India. One story tells of Prahlada surviving a fire. Another connects the playful use of colours with Krishna and Radha. Families and friends gather and share festive sweets."
+    },
+    "dateNote": {
+      "kk": "Мерекенің мерзімі үнді ай-күн күнтізбесіндегі Пхалгуна айының толған айына байланысты. Сондықтан қазіргі күнтізбеде күні жыл сайын өзгеріп, әдетте ақпанның соңына немесе наурызға келеді.",
+      "ru": "Дата праздника связана с полнолунием месяца Пхалгуна по индуистскому лунно-солнечному календарю. По григорианскому календарю Холи обычно приходится на конец февраля или март.",
+      "en": "The festival is timed around the full moon of Phalguna in the Hindu lunisolar calendar. The Gregorian date changes each year, usually falling in late February or March."
+    },
+    "traditions": [
+      {
+        "kk": "Холика Дахан — мереке қарсаңындағы рәсім. Адамдар жақсылықтың жамандықты жеңуін бейнелейтін алау маңына жиналады.",
+        "ru": "Холика Дахан — обряд накануне основного праздника. Люди собираются у костра, который символизирует победу добра над злом.",
+        "en": "Holika Dahan takes place on the eve of the main celebration. People gather around a bonfire symbolising the triumph of good over evil."
+      },
+      {
+        "kk": "Рангвали Холи күні адамдар бір-біріне гулал деп аталатын түрлі түсті ұнтақ сеуіп, боялған су шашады. Мерекелік дастарқанға салмасы бар гуджия тәтті бәліштері қойылады.",
+        "ru": "На Рангвали Холи люди осыпают друг друга цветным порошком гулал и брызгают подкрашенной водой. Одно из праздничных угощений — гуджия, сладкие пирожки с начинкой.",
+        "en": "On Rangwali Holi, people play with a coloured powder called gulal and splash coloured water. Gujiya, sweet filled pastries, are among the festive treats."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Incredible India · Holi",
+        "url": "https://www.incredibleindia.gov.in/en/festivals-and-events/holi"
+      },
+      {
+        "name": "Delhi Tourism · Holi",
+        "url": "https://www.delhitourism.gov.in/dt/festivals/holi.html"
+      },
+      {
+        "name": "EBSCO Research Starters · Holi",
+        "url": "https://www.ebsco.com/research-starters/religion-and-philosophy/holi-festival/"
+      }
+    ],
+    "image": {
+      "path": "images/festivals/holi/colourful-celebration.webp",
+      "alt": {
+        "kk": "Холи мерекесіне қатысушылар түрлі түсті түтіннің арасында",
+        "ru": "Участники Холи среди облаков разноцветного дыма",
+        "en": "Holi celebrants surrounded by clouds of coloured smoke"
+      },
+      "width": 736,
+      "height": 552
+    },
+    "gallery": [
+      {
+        "path": "images/festivals/holi/festive-drinks.webp",
+        "alt": {
+          "kk": "Науадағы екі сусын, гүлдер және түрлі түсті ұнтақ салынған ыдыстар",
+          "ru": "Поднос с двумя напитками, цветами и чашами цветного порошка",
+          "en": "A tray with two drinks, flowers and bowls of coloured powder"
+        },
+        "width": 533,
+        "height": 800
+      },
+      {
+        "path": "images/festivals/holi/decorated-figures.webp",
+        "alt": {
+          "kk": "Сәнделген мүсіндер мен түрлі түсті ұнтақ салынған табақтар",
+          "ru": "Украшенные фигурки и подносы с разноцветным порошком",
+          "en": "Decorated figures beside trays of coloured powder"
+        },
+        "width": 736,
+        "height": 880
+      },
+      {
+        "path": "images/festivals/holi/portrait-in-colour.webp",
+        "alt": {
+          "kk": "Айналасына түрлі түсті ұнтақ шашылған мерекеге қатысушы",
+          "ru": "Участница праздника в облаке разноцветного порошка",
+          "en": "A celebrant surrounded by a burst of coloured powder"
+        },
+        "width": 736,
+        "height": 1135
+      },
+      {
+        "path": "images/festivals/holi/coloured-hands.webp",
+        "alt": {
+          "kk": "Шеңбер құра созылған, түрлі түсті бояу жұққан алақандар",
+          "ru": "Ладони в разноцветной краске, вытянутые по кругу",
+          "en": "Palms covered in bright colours and held out in a circle"
+        },
+        "width": 736,
+        "height": 981
+      },
+      {
+        "path": "images/festivals/holi/celebration-crowd.webp",
+        "alt": {
+          "kk": "Мерекеге жиналған көпшіліктің үстіне төгілген гүл күлтелері",
+          "ru": "Праздничная толпа под дождём из цветочных лепестков",
+          "en": "A festive crowd under a shower of flower petals"
+        },
+        "width": 736,
+        "height": 920
+      },
+      {
+        "path": "images/festivals/holi/festival-sweets.webp",
+        "alt": {
+          "kk": "Түрлі түсті ұнтақ салынған ыдыстардың жанындағы мерекелік тәттілер",
+          "ru": "Праздничные сладости рядом с чашами цветного порошка",
+          "en": "Festive sweets beside bowls of coloured powder"
+        },
+        "width": 736,
+        "height": 920
+      },
+      {
+        "path": "images/festivals/holi/holi-lettering.webp",
+        "alt": {
+          "kk": "Түрлі түсті ұнтақ үстіндегі HOLI жазуы мен алақан ізі",
+          "ru": "Надпись HOLI и отпечаток ладони на цветном порошке",
+          "en": "The word HOLI and a handprint in coloured powder"
+        },
+        "width": 720,
+        "height": 1280
+      }
+    ],
+    "model": {
+      "path": "models/festivals/holi.glb",
+      "name": {
+        "kk": "Гулал бояулары",
+        "ru": "Краски гулал",
+        "en": "Gulal colours"
+      },
+      "description": {
+        "kk": "Холи мерекесінде қолданылатын түрлі түсті ұнтақтар.",
+        "ru": "Разноцветные порошки для празднования Холи.",
+        "en": "Coloured powders used during Holi."
+      }
+    }
+  },
+  {
+    "id": "goa-carnival",
+    "region": "south-asia",
+    "months": [
+      2,
+      3
+    ],
+    "coordinates": [
+      73.83,
+      15.49
+    ],
+    "name": {
+      "kk": "Гоа карнавалы",
+      "ru": "Карнавал в Гоа",
+      "en": "Goa Carnival"
+    },
+    "place": {
+      "kk": "Гоа, Үндістан · Оңтүстік Азия",
+      "ru": "Гоа, Индия · Южная Азия",
+      "en": "Goa, India · South Asia"
+    },
+    "date": {
+      "kk": "Ақпан немесе наурыз",
+      "ru": "Февраль или март",
+      "en": "February or March"
+    },
+    "short": {
+      "kk": "Гоадағы музыка, би және безендірілген платформалар шеруі.",
+      "ru": "Музыка, танцы и парады украшенных платформ в Гоа.",
+      "en": "Music, dancing and parades of decorated floats in Goa."
+    },
+    "description": {
+      "kk": "Гоа карнавалы — Үндістанның Гоа штатындағы көше мерекесі. Оның қалыптасуына португал карнавалы дәстүрі ықпал еткен. Қазір Панаджи мен штаттың басқа қалаларында жергілікті музыканттар, бишілер және түрлі киім киген өнерпаздар шеруге шығады.",
+      "ru": "Карнавал в Гоа — уличный праздник индийского штата Гоа, сформировавшийся под влиянием португальских карнавальных традиций. Сегодня в Панаджи и других городах штата проходят шествия с участием местных музыкантов, танцоров и артистов в костюмах.",
+      "en": "Goa Carnival is a street festival in the Indian state of Goa, shaped by Portuguese carnival traditions. Today, musicians, dancers and costumed performers take part in parades in Panaji and other towns across the state."
+    },
+    "dateNote": {
+      "kk": "Карнавал батыс христиан дәстүріндегі Ұлы ораза басталар алдындағы күндері өтеді. Сондықтан оның мерзімі жыл сайын өзгеріп, ақпанға немесе наурызға келеді.",
+      "ru": "Карнавал проходит в дни перед началом Великого поста по западнохристианскому календарю. Точные даты меняются из года в год и приходятся на февраль или март.",
+      "en": "The carnival takes place in the days before Lent in the Western Christian calendar. Its dates change each year and fall in February or March."
+    },
+    "traditions": [
+      {
+        "kk": "Мерекеге арнайы таңдалған Момо патша Панаджидегі алғашқы шеруді бастап, карнавалдың ашылуын жариялайды.",
+        "ru": "Король Момо, которого выбирают специально для праздника, объявляет начало карнавала и возглавляет первое шествие в Панаджи.",
+        "en": "King Momo, chosen for the occasion, opens the carnival and leads the opening parade in Panaji."
+      },
+      {
+        "kk": "Шеруде безендірілген платформалар, түрлі киім киген топтар және жергілікті музыканттар өнер көрсетеді. Осындай шерулер Гоаның бірнеше қаласында өтеді.",
+        "ru": "По улицам едут украшенные платформы, выступают местные музыканты и танцуют участники в костюмах. Такие шествия проходят в нескольких городах Гоа.",
+        "en": "Decorated floats, local musicians and costumed dancers parade through the streets. Several towns across Goa host their own processions."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Incredible India · Goa Carnival",
+        "url": "https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/destinations/goa/goa-carnival--carnaval-.html"
+      },
+      {
+        "name": "Incredible India · Goan Carnival traditions",
+        "url": "https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/destinations/states/goa/experiences/goan-carnival.html"
+      }
+    ],
+    "image": {
+      "path": "images/festivals/goa-carnival/king-momo-panaji.webp",
+      "alt": {
+        "kk": "2016 жылы Панаджи карнавалында Момо патша мен оның серіктері отырған арба",
+        "ru": "Карета короля Момо и его свиты на карнавале в Панаджи в 2016 году",
+        "en": "King Momo’s carriage and entourage at the 2016 carnival in Panaji"
+      },
+      "source": "https://commons.wikimedia.org/wiki/File:Panjim_Carnival_2016_Floats.jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "joegoauk69",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "modified": true,
+      "width": 1280,
+      "height": 838
+    },
+    "gallery": [
+      {
+        "path": "images/festivals/goa-carnival/panaji-parade-2019.webp",
+        "alt": {
+          "kk": "2019 жылы Панаджиде өткен Гоа карнавалының көше шеруі",
+          "ru": "Уличное шествие карнавала в Гоа в Панаджи в 2019 году",
+          "en": "A street parade at the 2019 Goa Carnival in Panaji"
+        },
+        "source": "https://commons.wikimedia.org/wiki/File:Carnival_in_Goa_-_Panjim_2019_-_Picture_1.jpg",
+        "license": "CC BY-SA 4.0",
+        "author": "Iamvardhana",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "modified": true,
+        "width": 960,
+        "height": 1280
+      }
+    ],
+    "model": {
+      "path": "models/festivals/goa-carnival.glb",
+      "name": {
+        "kk": "Карнавал платформасы",
+        "ru": "Карнавальная платформа",
+        "en": "Carnival float"
+      },
+      "description": {
+        "kk": "Гоа карнавалындағы көшедегі шеру платформасының үлгісі.",
+        "ru": "Модель украшенной платформы для уличного шествия в Гоа.",
+        "en": "A model of a decorated street parade float from Goa Carnival."
+      }
+    }
+  },
+  {
+    "id": "lantern-festival",
+    "region": "east-asia",
+    "months": [
+      2,
+      3
+    ],
+    "coordinates": [
+      121.49,
+      31.23
+    ],
+    "name": {
+      "kk": "Шамдар мерекесі",
+      "ru": "Праздник фонарей",
+      "en": "Lantern Festival"
+    },
+    "place": {
+      "kk": "Қытай · Шығыс Азия",
+      "ru": "Китай · Восточная Азия",
+      "en": "China · East Asia"
+    },
+    "date": {
+      "kk": "Ақпан немесе наурыз",
+      "ru": "Февраль или март",
+      "en": "February or March"
+    },
+    "short": {
+      "kk": "Қытайдың Жаңа жыл мерекесін қорытындылайтын шамдар кеші.",
+      "ru": "Вечер фонарей и загадок, завершающий празднование китайского Нового года.",
+      "en": "An evening of lanterns and riddles that closes the Chinese New Year celebrations."
+    },
+    "description": {
+      "kk": "Шамдар мерекесі, немесе Юаньсяо (元宵节), Қытайдың дәстүрлі Жаңа жыл мерекесін қорытындылайды. Ол жаңа жылдың алғашқы толған айына сәйкес келеді. Кешке адамдар жарық шамдарды тамашалауға шығады. Шанхайдағы Юйюань бағындағы шамдар көрмесі — осы мерекені көруге болатын танымал орындардың бірі.",
+      "ru": "Праздник фонарей, или Юаньсяо (元宵节), завершает традиционные празднования китайского Нового года и совпадает с первым полнолунием года. Вечером люди выходят смотреть световые композиции. Одна из известных выставок фонарей проходит в саду Юйюань в Шанхае.",
+      "en": "The Lantern Festival, or Yuanxiao (元宵节), closes the traditional Chinese New Year celebrations and marks the first full moon of the year. People go out in the evening to see illuminated displays. One well-known display takes place in Shanghai’s Yuyuan Garden."
+    },
+    "dateNote": {
+      "kk": "Мереке дәстүрлі қытай күнтізбесінің бірінші айының 15-күні өтеді. Григориан күнтізбесінде күні жыл сайын өзгеріп, әдетте ақпанға немесе наурыздың басына келеді.",
+      "ru": "Юаньсяо отмечают на 15-й день первого месяца традиционного китайского календаря. По григорианскому календарю дата меняется и обычно выпадает на февраль или начало марта.",
+      "en": "Yuanxiao falls on the 15th day of the first month of the traditional Chinese calendar. Its Gregorian date varies, usually falling in February or early March."
+    },
+    "traditions": [
+      {
+        "kk": "Адамдар шамдар жағып, оларға бекітілген жұмбақтарды шешеді. Кейбір жерлерде мерекеге айдаһар мен арыстан билері қосылады.",
+        "ru": "На улицах зажигают фонари, а к некоторым прикрепляют загадки. В отдельных местах устраивают танцы дракона и льва.",
+        "en": "People light lanterns and try to solve riddles attached to some of them. Dragon and lion dances are also held in some places."
+      },
+      {
+        "kk": "Мерекеге жабысқақ күріш ұнынан дөңгелек тағам дайындайды. Оның түрлерін юаньсяо немесе танъюань деп атайды. Дөңгелек пішін отбасының бірлігін білдіреді.",
+        "ru": "К празднику готовят круглые шарики из клейкой рисовой муки. Их разновидности называют юаньсяо и танъюань. Круглая форма символизирует единство семьи.",
+        "en": "Round dumplings made from glutinous rice flour are a festive food, with varieties known as yuanxiao and tangyuan. Their shape symbolises family togetherness."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Shanghai Municipal Government · Lantern Festival",
+        "url": "https://english.shanghai.gov.cn/en-LearnChinese/20250213/15ce980152ba496d91fb74c5b610c6c9.html"
+      },
+      {
+        "name": "China Culture · Lantern Festival",
+        "url": "https://en.chinaculture.org/focus/focus/2016chunjie/2016-01/05/content_651997.htm"
+      }
+    ],
+    "image": {
+      "path": "images/festivals/lantern-festival/street-lanterns.webp",
+      "alt": {
+        "kk": "Кешкі көшенің үстіне тізіліп ілінген түрлі түсті қағаз шамдар",
+        "ru": "Ряды разноцветных бумажных фонарей над вечерней улицей",
+        "en": "Rows of colourful paper lanterns suspended above a street at dusk"
+      },
+      "width": 622,
+      "height": 1280
+    },
+    "gallery": [
+      {
+        "path": "images/festivals/lantern-festival/fish-lantern-procession.webp",
+        "alt": {
+          "kk": "Түнгі шеруде адамдар балық пішінді үлкен шам көтеріп келеді",
+          "ru": "Участники ночного шествия несут большой фонарь в форме рыбы",
+          "en": "People carry a large fish-shaped lantern in a night procession"
+        },
+        "width": 736,
+        "height": 981
+      },
+      {
+        "path": "images/festivals/lantern-festival/lantern-performance.webp",
+        "alt": {
+          "kk": "Шамдармен безендірілген ғимарат ішінде өнер көрсетіп жүрген бишілер",
+          "ru": "Выступление танцоров в зале, украшенном фонарями",
+          "en": "Dancers performing in a hall hung with lanterns"
+        },
+        "width": 736,
+        "height": 1076
+      },
+      {
+        "path": "images/festivals/lantern-festival/sky-lanterns.webp",
+        "alt": {
+          "kk": "Тілектер жазылған қағаз шамдар түнгі аспанға көтеріліп барады. Түсірілген жері көрсетілмеген.",
+          "ru": "Бумажные небесные фонари с пожеланиями. Место съёмки не указано.",
+          "en": "Paper sky lanterns bearing wishes. The location is unspecified."
+        },
+        "width": 720,
+        "height": 1280
+      },
+      {
+        "path": "images/festivals/lantern-festival/festive-table.webp",
+        "alt": {
+          "kk": "Түрлі тағамдар қойылған қызыл түсті мерекелік дастарқан",
+          "ru": "Праздничный стол на красной скатерти с разными блюдами",
+          "en": "A festive table with assorted dishes on a red cloth"
+        },
+        "width": 300,
+        "height": 400
+      }
+    ],
+    "model": {
+      "path": "models/festivals/lantern-festival.glb",
+      "name": {
+        "kk": "Қызыл шам",
+        "ru": "Красный фонарь",
+        "en": "Red lantern"
+      },
+      "description": {
+        "kk": "Қытайдағы Шамдар мерекесінің дәстүрлі әшекейі.",
+        "ru": "Традиционное украшение китайского Праздника фонарей.",
+        "en": "A traditional decoration for China’s Lantern Festival."
+      }
     }
   }
 ]

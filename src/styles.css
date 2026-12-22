@@ -15,3 +15,168 @@
 
 .card-photo-credit{position:absolute;bottom:7px;right:7px;left:7px;text-align:right;font-size:7px;color:var(--primary-foreground);text-shadow:0 1px 3px oklch(.1 0 0);pointer-events:none}
 @media(max-width:760px){.map-content{width:640px!important;height:329px!important}.map-canvas{left:0;width:640px;height:329px}}
+
+.detail-photo--uncropped img {
+  display: block;
+  height: auto;
+  max-height: 525px;
+  object-fit: contain;
+  background: var(--muted);
+}
+
+.festival-gallery {
+  margin-top: 45px;
+}
+
+.festival-gallery h2 {
+  margin-bottom: 20px;
+}
+
+.festival-gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
+  gap: 18px;
+}
+
+.festival-gallery figure {
+  margin: 0;
+  overflow: hidden;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+
+.festival-gallery img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: contain;
+  background: var(--muted);
+}
+
+.festival-gallery figcaption {
+  padding: 12px;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.festival-gallery figcaption small {
+  display: block;
+  margin-top: 5px;
+  color: var(--muted-foreground);
+}
+
+.marker-chuseok {
+  margin-left: -8px;
+  margin-top: -25px;
+}
+
+.marker-holi {
+  margin-top: -34px;
+}
+
+.marker-chuseok .marker-name,
+.marker-holi .marker-name {
+  position: absolute;
+  right: 0;
+  bottom: calc(100% + 3px);
+}
+
+@media (max-width: 760px) {
+  .marker-holi {
+    margin-left: -28px;
+  }
+}
+
+.marker-lantern-festival .marker-name {
+  position: absolute;
+  right: calc(100% + 5px);
+  top: 7px;
+}
+
+.festival-model {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  margin-top: 44px;
+  overflow: hidden;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+}
+
+.festival-model-info {
+  padding: clamp(18px, 4vw, 30px);
+}
+
+.festival-model-info h2 {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.festival-model-info h2 svg {
+  color: var(--primary);
+  flex-shrink: 0;
+}
+
+.festival-model-info p {
+  max-width: 56ch;
+  margin-top: 10px;
+  color: var(--muted-foreground);
+  line-height: 1.65;
+}
+
+.festival-model-info .primary-button {
+  margin-top: 17px;
+}
+
+.festival-model-stage {
+  background: var(--accent);
+  border-top: 1px solid var(--border);
+}
+
+.festival-model-stage model-viewer {
+  display: block;
+  position: relative;
+  width: 100%;
+  height: clamp(280px, 55vw, 460px);
+  outline-offset: -4px;
+}
+
+.festival-model-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 8px 14px;
+  border-top: 1px solid var(--border);
+}
+
+.festival-model-hint {
+  color: var(--muted-foreground);
+  font-size: 12px;
+}
+
+.festival-model-zoom {
+  display: flex;
+  flex: 0 0 auto;
+  gap: 6px;
+}
+
+.festival-model-zoom button {
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--card);
+  color: var(--primary);
+}
+
+.festival-model-ar {
+  position: absolute;
+  right: 14px;
+  bottom: 14px;
+}

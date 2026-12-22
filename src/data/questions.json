@@ -1,6 +1,7 @@
 [
   {
     "id": "q-nauryz",
+    "festivalId": "nauryz",
     "title": {
       "kk": "Наурыз нені білдіреді?",
       "ru": "Что символизирует Наурыз?",
@@ -41,6 +42,7 @@
   },
   {
     "id": "q-diwali",
+    "festivalId": "diwali",
     "title": {
       "kk": "Дивалиде қандай шамдар жағылады?",
       "ru": "Какие лампы зажигают на Дивали?",
@@ -81,6 +83,7 @@
   },
   {
     "id": "q-hanami",
+    "festivalId": "hanami",
     "title": {
       "kk": "Ханами қандай дәстүр?",
       "ru": "Какой традиции посвящено Ханами?",
@@ -121,6 +124,7 @@
   },
   {
     "id": "q-tet",
+    "festivalId": "tet",
     "title": {
       "kk": "Тэт қай елдің жаңа жылы?",
       "ru": "В какой стране Тэт отмечают как Новый год?",
@@ -161,6 +165,7 @@
   },
   {
     "id": "q-songkran",
+    "festivalId": "songkran",
     "title": {
       "kk": "Сонгкранда су нені білдіреді?",
       "ru": "Что символизирует вода на Сонгкране?",
@@ -197,6 +202,252 @@
       "kk": "Су құю тазаруды, құрмет пен жаңа жылға ізгі тілекті білдіреді.",
       "ru": "Обливание водой символизирует очищение, уважение и добрые пожелания на новый год.",
       "en": "Pouring water symbolises cleansing, reverence and good fortune for the new year."
+    }
+  },
+  {
+    "id": "q-day-of-the-dead",
+    "festivalId": "day-of-the-dead",
+    "title": {
+      "kk": "Мексикада Өлілер күнінде үйдегі еске алу үстеліне не қояды?",
+      "ru": "Что ставят на домашний алтарь в День мёртвых в Мексике?",
+      "en": "What is placed on a home altar for Mexico’s Day of the Dead?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "kk": "Жұмбақ жазылған шамдар",
+          "ru": "Фонари с загадками",
+          "en": "Lanterns with riddles"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "kk": "Гүлдер мен тағамдар",
+          "ru": "Цветы и угощения",
+          "en": "Flowers and food offerings"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "kk": "Түрлі түсті бояу ұнтағы",
+          "ru": "Цветной порошок",
+          "en": "Coloured powder"
+        }
+      }
+    ],
+    "correctId": "b",
+    "explanation": {
+      "kk": "Гүлдер мен тағамдар қайтыс болған жақындарды еске алуға арналған дастарқанға қойылады.",
+      "ru": "Цветы и угощения размещают на алтарях в память об умерших близких.",
+      "en": "Flowers and food offerings decorate altars in remembrance of loved ones who have died."
+    }
+  },
+  {
+    "id": "q-chuseok",
+    "festivalId": "chuseok",
+    "title": {
+      "kk": "Чусокқа арнап жарты ай пішінінде қандай күріш тағамын дайындайды?",
+      "ru": "Какие рисовые лепёшки в форме полумесяца готовят на Чусок?",
+      "en": "Which half-moon rice cakes are made for Chuseok?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "kk": "Танъюань",
+          "ru": "Танъюань",
+          "en": "Tangyuan"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "kk": "Баньтьынг",
+          "ru": "Баньтьынг",
+          "en": "Bánh chưng"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "kk": "Сонпхён",
+          "ru": "Сонпхён",
+          "en": "Songpyeon"
+        }
+      }
+    ],
+    "correctId": "c",
+    "explanation": {
+      "kk": "Сонпхён — жарты ай пішініндегі күріш тағамы. Салмасына күнжіт, бұршақ немесе талшын салуға болады.",
+      "ru": "Сонпхён — рисовые лепёшки в форме полумесяца с начинкой, например из кунжута, бобов или каштанов.",
+      "en": "Songpyeon are half-moon rice cakes that can be filled with sesame, beans or chestnuts."
+    }
+  },
+  {
+    "id": "q-ivan-kupala",
+    "festivalId": "ivan-kupala",
+    "title": {
+      "kk": "Кей өңірлерде Иван Купала түнінде өзенге не жіберген?",
+      "ru": "Что в некоторых местностях пускали по реке в ночь на Ивана Купалу?",
+      "en": "In some places, what did people float down a river on Kupala Night?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "kk": "Дала гүлдерінен тоқылған гүлтәждерді",
+          "ru": "Венки из полевых цветов",
+          "en": "Wildflower wreaths"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "kk": "Әшекейленген тостағандарды",
+          "ru": "Украшенные чаши",
+          "en": "Decorated bowls"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "kk": "Жапыраққа оралған күріш бәліштерін",
+          "ru": "Рисовые пироги в листьях",
+          "en": "Rice cakes wrapped in leaves"
+        }
+      }
+    ],
+    "correctId": "a",
+    "explanation": {
+      "kk": "Гүлтәжді өзенге жіберіп, оның қалай жүзгеніне қарап болашақты болжаған.",
+      "ru": "По тому, как венок плыл по реке, пытались предсказать будущее.",
+      "en": "People watched how the wreath drifted and tried to read their fortunes."
+    }
+  },
+  {
+    "id": "q-holi",
+    "festivalId": "holi",
+    "title": {
+      "kk": "Холи мерекесінде шашатын түрлі түсті ұнтақ қалай аталады?",
+      "ru": "Как называется цветной порошок, которым осыпают друг друга на Холи?",
+      "en": "What is the coloured powder used during Holi called?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "kk": "Дийя",
+          "ru": "Дийя",
+          "en": "Diya"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "kk": "Гуджия",
+          "ru": "Гуджия",
+          "en": "Gujiya"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "kk": "Гулал",
+          "ru": "Гулал",
+          "en": "Gulal"
+        }
+      }
+    ],
+    "correctId": "c",
+    "explanation": {
+      "kk": "Гулал — Холи мерекесінде бір-біріне шашатын түрлі түсті ұнтақ. Гуджия — мерекелік тәтті бәліш.",
+      "ru": "Гулал — цветной порошок для Холи. Гуджия — сладкий пирожок, которым угощают на празднике.",
+      "en": "Gulal is the coloured powder used at Holi. Gujiya is a sweet pastry eaten during the festival."
+    }
+  },
+  {
+    "id": "q-goa-carnival",
+    "festivalId": "goa-carnival",
+    "title": {
+      "kk": "Панаджиде Гоа карнавалының алғашқы шеруін кім бастайды?",
+      "ru": "Кто возглавляет первое шествие карнавала в Гоа в городе Панаджи?",
+      "en": "Who leads the opening Goa Carnival parade in Panaji?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "kk": "Шерудің ең жас қатысушысы",
+          "ru": "Самый юный участник шествия",
+          "en": "The youngest participant in the parade"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "kk": "Момо патша",
+          "ru": "Король Момо",
+          "en": "King Momo"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "kk": "Қаланың ең қарт тұрғыны",
+          "ru": "Старейший житель города",
+          "en": "The oldest resident of the city"
+        }
+      }
+    ],
+    "correctId": "b",
+    "explanation": {
+      "kk": "Мерекеге арнайы таңдалатын Момо патша карнавалдың ашылуын жариялап, алғашқы шеруді бастайды.",
+      "ru": "Короля Момо выбирают специально для праздника. Он объявляет открытие карнавала и возглавляет первое шествие.",
+      "en": "King Momo is chosen for the occasion to open the carnival and lead its first parade."
+    }
+  },
+  {
+    "id": "q-lantern-festival",
+    "festivalId": "lantern-festival",
+    "title": {
+      "kk": "Қытайдың Шамдар мерекесінде жұмбақтарды қайда іледі?",
+      "ru": "К чему прикрепляют загадки на китайском Празднике фонарей?",
+      "en": "What are riddles attached to at China’s Lantern Festival?"
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": {
+          "kk": "Шамдарға",
+          "ru": "К фонарям",
+          "en": "To lanterns"
+        }
+      },
+      {
+        "id": "b",
+        "text": {
+          "kk": "Тағам салынған ыдыстарға",
+          "ru": "К посуде с угощениями",
+          "en": "To dishes of food"
+        }
+      },
+      {
+        "id": "c",
+        "text": {
+          "kk": "Пикникке арналған төсеніштерге",
+          "ru": "К пледам для пикника",
+          "en": "To picnic blankets"
+        }
+      }
+    ],
+    "correctId": "a",
+    "explanation": {
+      "kk": "Жұмбақтарды кейбір шамдарға іледі. Мерекеге келгендер олардың жауабын табуға тырысады.",
+      "ru": "Загадки прикрепляют к некоторым фонарям, и посетители праздника стараются их разгадать.",
+      "en": "Some lanterns carry riddles for festival visitors to solve."
     }
   }
 ]

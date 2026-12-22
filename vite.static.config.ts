@@ -7,7 +7,8 @@ import { fileURLToPath, URL } from 'node:url';
 // GitHub Pages build: browser-only React app, no application server.
 export default defineConfig({
   base: '/AlemFest/',
-  plugins: [tanstackRouter({ target: 'react', autoCodeSplitting: false }), react(), tailwindcss()],
+  // Lovable's TanStack Start config owns src/routeTree.gen.ts.
+  plugins: [tanstackRouter({ target: 'react', enableRouteGeneration: false, autoCodeSplitting: false }), react(), tailwindcss()],
   define: { 'import.meta.env.VITE_STATIC_EXPORT': JSON.stringify('true') },
   resolve: { alias: { '@': fileURLToPath(new URL('./src', import.meta.url)) } },
   build: { outDir: 'dist', emptyOutDir: true },

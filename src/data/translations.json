@@ -114,6 +114,11 @@
     "ru": "Юго-Восточная Азия",
     "en": "Southeast Asia"
   },
+  "eastern-europe": {
+    "kk": "Шығыс Еуропа",
+    "ru": "Восточная Европа",
+    "en": "Eastern Europe"
+  },
   "americas": {
     "kk": "Америка",
     "ru": "Америка",
@@ -195,9 +200,9 @@
     "en": "How well do you know the world’s traditions?"
   },
   "quizIntro": {
-    "kk": "5 сұрақ, 5 жаңа жаңалық. Саяхатыңызда үйренгеніңізді тексеріңіз.",
-    "ru": "5 вопросов, 5 новых открытий. Проверьте, что вы узнали в своём путешествии.",
-    "en": "5 questions, 5 new discoveries. Put what you’ve learned on your journey to the test."
+    "kk": "Атластағы әр мереке туралы бір сұраққа жауап беріңіз.",
+    "ru": "Ответьте на один вопрос о каждом празднике из атласа.",
+    "en": "Answer one question about each festival in the atlas."
   },
   "startQuiz": {
     "kk": "Викторинаны бастау",
@@ -243,6 +248,56 @@
     "kk": "Фото",
     "ru": "Фото",
     "en": "Photo"
+  },
+  "openModel": {
+    "kk": "3D үлгісін ашу",
+    "ru": "Открыть 3D-модель",
+    "en": "Open 3D model"
+  },
+  "loadingModel": {
+    "kk": "3D үлгісі жүктелуде…",
+    "ru": "Загружается 3D-модель…",
+    "en": "Loading 3D model…"
+  },
+  "modelError": {
+    "kk": "3D үлгісі жүктелмеді. Қайта ашып көріңіз.",
+    "ru": "Не удалось загрузить модель. Попробуйте открыть её ещё раз.",
+    "en": "The model could not load. Try opening it again."
+  },
+  "modelHint": {
+    "kk": "Үлгіні айналдыру үшін сүйреңіз.",
+    "ru": "Перетаскивайте модель, чтобы вращать её.",
+    "en": "Drag to rotate the model."
+  },
+  "zoomInModel": {
+    "kk": "3D үлгісін жақындату",
+    "ru": "Приблизить модель",
+    "en": "Zoom in on the model"
+  },
+  "zoomOutModel": {
+    "kk": "3D үлгісін алыстату",
+    "ru": "Отдалить модель",
+    "en": "Zoom out on the model"
+  },
+  "viewModelInAr": {
+    "kk": "AR арқылы көру",
+    "ru": "Посмотреть в AR",
+    "en": "View in AR"
+  },
+  "gallery": {
+    "kk": "Фотосуреттер",
+    "ru": "Фотографии",
+    "en": "Photos"
+  },
+  "providedPhoto": {
+    "kk": "Ұсынылған фотосурет",
+    "ru": "Предоставленный снимок",
+    "en": "Supplied photo"
+  },
+  "photoLicenseUnknown": {
+    "kk": "Лицензиясы көрсетілмеген",
+    "ru": "Лицензия не указана",
+    "en": "Licence unspecified"
   },
   "imageChanged": {
     "kk": "Өлшемі өзгертілді, WebP; кадрлануы мүмкін",

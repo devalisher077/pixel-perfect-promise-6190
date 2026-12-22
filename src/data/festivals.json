@@ -55,19 +55,23 @@
       {
         "name": "UNESCO",
         "url": "https://ich.unesco.org/en/RL/nawrouz-novruz-nowrouz-nowrouz-nawrouz-nauryz-nooruz-nowruz-navruz-nevruz-nowruz-navruz-02097"
+      },
+      {
+        "name": "Қазақстан Үкіметі · Government of Kazakhstan",
+        "url": "https://www.gov.kz/article/33969?lang=en"
       }
     ],
     "image": {
       "path": "images/festivals/nauryz.webp",
       "alt": {
-        "kk": "Наурыз мерекесі",
-        "ru": "Праздник Наурыз",
-        "en": "Nauryz celebration"
+        "kk": "Павлодардағы Наурыз мерекесі",
+        "ru": "Празднование Наурыза в Павлодаре",
+        "en": "Nauryz celebrations in Pavlodar"
       },
-      "source": "",
-      "license": "",
-      "author": "",
-      "licenseUrl": "",
+      "source": "https://commons.wikimedia.org/wiki/File:Nauryz_in_Pavlodar.jpg",
+      "license": "CC BY 4.0",
+      "author": "Graphique38",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
       "modified": true
     }
   },
@@ -133,14 +137,14 @@
     "image": {
       "path": "images/festivals/diwali.webp",
       "alt": {
-        "kk": "Дивали мерекесі",
-        "ru": "Праздник Дивали",
-        "en": "Diwali celebration"
+        "kk": "Дивалидің жанып тұрған май шамдары",
+        "ru": "Зажжённые масляные лампы Дивали",
+        "en": "Glowing Diwali oil lamps"
       },
-      "source": "",
-      "license": "",
-      "author": "",
-      "licenseUrl": "",
+      "source": "https://commons.wikimedia.org/wiki/File:Diwali_lamps.jpg",
+      "license": "CC BY 2.0",
+      "author": "Anand",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
       "modified": true
     }
   },
@@ -207,14 +211,14 @@
     "image": {
       "path": "images/festivals/hanami.webp",
       "alt": {
-        "kk": "Ханами мерекесі",
-        "ru": "Праздник Ханами",
-        "en": "Hanami celebration"
+        "kk": "Киотодағы Маруяма саябағында сакураны тамашалау",
+        "ru": "Любование сакурой в парке Маруяма в Киото",
+        "en": "Cherry blossom viewing in Kyoto’s Maruyama Park"
       },
-      "source": "",
-      "license": "",
-      "author": "",
-      "licenseUrl": "",
+      "source": "https://commons.wikimedia.org/wiki/File:Maruyama_Koen_hanami.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Japanexperterna.se",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
       "modified": true
     }
   },
@@ -280,14 +284,14 @@
     "image": {
       "path": "images/festivals/tet.webp",
       "alt": {
-        "kk": "Тэт мерекесі",
-        "ru": "Праздник Тэт",
-        "en": "Tết celebration"
+        "kk": "Сайгондағы Тэт мерекесінің безендірілуі",
+        "ru": "Праздничное оформление Тэта в Сайгоне",
+        "en": "Tết decorations in Saigon"
       },
-      "source": "",
-      "license": "",
-      "author": "",
-      "licenseUrl": "",
+      "source": "https://commons.wikimedia.org/wiki/File:Tet_Binh_than_,_Saigon_Vietnam_-_panoramio.jpg",
+      "license": "CC BY 3.0",
+      "author": "trungydang",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
       "modified": true
     }
   },
@@ -352,14 +356,14 @@
     "image": {
       "path": "images/festivals/songkran.webp",
       "alt": {
-        "kk": "Сонгкран мерекесі",
-        "ru": "Праздник Сонгкран",
-        "en": "Songkran celebration"
+        "kk": "Таиландтың Пхибун-Мангсахан қаласындағы Сонгкран",
+        "ru": "Сонгкран в Пхибун-Мангсахане, Таиланд",
+        "en": "Songkran in Phibun Mangsahan, Thailand"
       },
-      "source": "",
-      "license": "",
-      "author": "",
-      "licenseUrl": "",
+      "source": "https://commons.wikimedia.org/wiki/File:Songkran_in_Phibun_Mangsahan,_Thailand_-_April_2026.jpg",
+      "license": "CC0",
+      "author": "PhiPhiUbon",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "modified": true
     }
   },
@@ -425,14 +429,14 @@
     "image": {
       "path": "images/festivals/day-of-the-dead.webp",
       "alt": {
-        "kk": "Өлілер күні мерекесі",
-        "ru": "Праздник День мёртвых",
-        "en": "Day of the Dead celebration"
+        "kk": "Мексикадағы Өлілер күніне арналған еске алу алтары",
+        "ru": "Памятный алтарь ко Дню мёртвых в Мексике",
+        "en": "A Day of the Dead remembrance altar in Mexico"
       },
-      "source": "",
-      "license": "",
-      "author": "",
-      "licenseUrl": "",
+      "source": "https://commons.wikimedia.org/wiki/File:Altar_d%C3%ADa_de_muertos.png",
+      "license": "CC BY-SA 3.0",
+      "author": "Maricelafi",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
       "modified": true
     }
   }

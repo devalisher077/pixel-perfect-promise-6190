@@ -1,29 +1,60 @@
-# Welcome to your Lovable project
+# AlemFest
 
-This project was built with [Lovable](https://lovable.dev).
+Образовательный культурный атлас на Қазақша (`kk`, по умолчанию), Русском (`ru`) и English (`en`). Шесть праздников, интерактивная карта мира, каталог с фильтрами, отдельные страницы и викторина из пяти вопросов. Контент хранится локально, регистрация, база данных и отдельный сервер приложению не нужны.
 
-## Build with Lovable
+## Локальный запуск
 
-Open your project in the [Lovable editor](https://lovable.dev) and keep building.
-
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: connect the project to GitHub and every change made in Lovable is committed straight to your repository.
-- **Full ownership**: this code is yours. Push to your repository and your changes sync back into Lovable, ready for your next prompt.
-
-## Development
-
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
+Требуется Node.js 22 и npm.
 
 ```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
-npm run dev
+npm ci
+npm run dev:static
 ```
 
-## Built with
+Откройте показанный Vite адрес с `/AlemFest/`. `npm run dev` — режим предпросмотра Lovable на TanStack Start, с обычными адресами страниц. Экспорт для GitHub Pages — отдельная браузерная сборка React + TypeScript + Vite с теми же страницами и TanStack Router. Вместо React Router / HashRouter используется `createHashHistory`: результат — такие же прямые ссылки с решёткой, без второго маршрутизатора.
 
-- TanStack Start
-- TypeScript
-- React
-- Tailwind CSS
+## Сборка для GitHub Pages
+
+```sh
+npm run build
+npm run preview:static
+```
+
+В `dist` находится статический сайт. `vite.static.config.ts` задаёт `base: '/AlemFest/'`. Серверные функции и серверный runtime в этот экспорт не включаются. Ссылки вида `https://USERNAME.github.io/AlemFest/#/festivals/nauryz` открываются после обновления страницы. Не открывайте index.html через file://: используйте HTTP-сервер.
+
+## Публикация
+
+1. Разместите исходники в GitHub-репозитории **AlemFest** с основной веткой `main`.
+2. В **Settings → Pages → Source** выберите **GitHub Actions**.
+3. Отправьте изменения в `main` либо запустите **Actions → Deploy AlemFest to GitHub Pages → Run workflow**.
+4. Workflow выполняет `npm ci`, тесты, `npm run build` и публикует `dist`.
+5. После успешного запуска проверьте сайт, прямую ссылку выше и `https://USERNAME.github.io/AlemFest/images/festivals/nauryz.webp` (также пять остальных изображений).
+
+Публикация Lovable и GitHub Pages — отдельные процессы. Для сборки в окружении Lovable сохранён `npm run build:lovable`.
+
+## Переводы и контент
+
+- `src/data/festivals.json` — карточки, месяцы фильтра, приблизительные координаты `[longitude, latitude]`, описание, две традиции, источники и сведения об изображении.
+- `src/data/questions.json` — пять вопросов. `id`, идентификаторы ответов и `correctId` не меняйте при переводе.
+- `src/data/translations.json` — подписи интерфейса; `src/data/months.json` — названия месяцев.
+- У каждого текста есть ключи `kk`, `ru`, `en`. Смена языка не сбрасывает фильтры в адресе и прогресс викторины. Выбранный язык сохраняется в localStorage; ошибки доступа к хранилищу не мешают работе.
+- Викторина сохраняет состояние во время навигации и смены языка, но не после полного перезапуска страницы.
+- Месяцы — возможный период празднования, а не календарь событий на конкретный год. Подвижные даты поясняются в карточках.
+
+## Изображения и лицензии
+
+WebP-файлы лежат в `public/images/festivals/`. При замене фотографии проверьте её лицензию, затем обновите `image.path`, `image.alt` на трёх языках, `image.author`, `image.source`, `image.license`, `image.licenseUrl`. Если подходящего лицензированного фото нет, используйте локальную заглушку и явно укажите это в описании изображения.
+
+Картинки загружаются через `import.meta.env.BASE_URL`, поэтому работают в подпапке. В каталогах и на страницах видна атрибуция. Фотографии Wikimedia Commons уменьшены и преобразованы в WebP; кадрирование выполняется при показе. Изображения CC BY-SA распространяются по соответствующей указанной лицензии — эти условия продолжают действовать на их WebP-версии. Авторство, ссылки на оригиналы и лицензии указаны в JSON и на странице праздника.
+
+Карта: Natural Earth, public domain, https://www.naturalearthdata.com/about/terms-of-use/. Маркеры показывают примерную репрезентативную точку, а не все места празднования. Карта не требует ключей или загрузки тайлов.
+
+3D и AR скрыты: лицензированная модель юрты не предоставлена. Не показывайте эти кнопки без проверенной модели и её лицензии.
+
+## Проверки
+
+```sh
+npm test -- --maxWorkers=2
+```
+
+Проверьте открытие с карты, фильтр, пустой результат, язык без потери состояния, подсчёт баллов, мобильный экран и обновление прямой ссылки. Для изображений после публикации нужна проверка реального адреса GitHub Pages.

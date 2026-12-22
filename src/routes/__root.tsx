@@ -77,7 +77,7 @@ function ErrorComponent({ error, reset }: ErrorComponentProps) {
 }
 
 export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()({
-  validateSearch: (search: Record<string, unknown>): { region?: string; month?: string } => ({ ...(typeof search["region"] === "string" ? {region: search["region"]} : {}), ...(typeof search["month"] === "string" ? {month: search["month"]} : {}) }),
+  validateSearch: (search: Record<string, unknown>): { region?: string | undefined; month?: string | undefined } => ({ ...(typeof search["region"] === "string" ? {region: search["region"]} : {}), ...(typeof search["month"] === "string" ? {month: search["month"]} : {}) }),
   head: () => ({
     // Replace these placeholders with the app's name and description when first building the app.
     // Each content route, / included, must still set its own head(). Never add og:image or
@@ -103,7 +103,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { rel: "stylesheet", href: "https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" },
     ],
   }),
-  ...(import.meta.env.VITE_STATIC_EXPORT === "true" ? {} : { shellComponent: RootShell }),
+  ...(import.meta.env["VITE_STATIC_EXPORT"] === "true" ? {} : { shellComponent: RootShell }),
   component: RootComponent,
   notFoundComponent: NotFoundComponent,
   errorComponent: ErrorComponent,
@@ -129,7 +129,7 @@ function RootComponent() {
   return (
     <QueryClientProvider client={queryClient}>
       {/* Required: nested routes render here. Removing <Outlet /> breaks all child routes. */}
-      <AtlasProvider><Header /><Outlet /><Footer /></AtlasProvider>
+      <AtlasProvider>{import.meta.env["VITE_STATIC_EXPORT"] === "true" && <HeadContent />}<Header /><Outlet /><Footer /></AtlasProvider>
     </QueryClientProvider>
   );
 }

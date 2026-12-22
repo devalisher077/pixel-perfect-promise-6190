@@ -28,3 +28,9 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## AlemFest architecture
+- Keep local trilingual festival, interface and quiz data in `src/data` with stable IDs; switching locale must not replace filters or quiz state.
+- Keep the Lovable TanStack Start preview and a browser-only Vite export in `vite.static.config.ts`; the export uses TanStack hash history so GitHub Pages deep links need no server fallback.
+- Keep licensed WebP festival photos in `public/images/festivals` and resolve public paths with Vite BASE_URL; the owner requires portable assets for /AlemFest/ hosting.
+- Never add accounts, backend storage or server-dependent application features; this atlas must work as static files.

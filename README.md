@@ -20,15 +20,15 @@ npm run build
 npm run preview:static
 ```
 
-В `dist` находится статический сайт. `vite.static.config.ts` задаёт `base: '/AlemFest/'`. Серверные функции и серверный runtime в этот экспорт не включаются. Ссылки вида `https://USERNAME.github.io/AlemFest/#/festivals/nauryz` открываются после обновления страницы. Не открывайте index.html через file://: используйте HTTP-сервер.
+В `dist` находится статический сайт. При локальной сборке Vite использует путь `/AlemFest/` по умолчанию. Чтобы воспроизвести настройку GitHub Pages для репозитория `pixel-perfect-promise-6190`, выполните `npm run build -- --base /pixel-perfect-promise-6190/`. Прямые ссылки с решёткой, например `https://USERNAME.github.io/REPOSITORY/#/festivals/nauryz`, открываются после обновления страницы.
 
 ## Публикация
 
-1. Разместите исходники в GitHub-репозитории **AlemFest** с основной веткой `main`.
-2. В **Settings → Pages → Source** выберите **GitHub Actions**.
+1. Разместите исходники в GitHub-репозитории с основной веткой `main`.
+2. В **Settings → Pages → Build and deployment → Source** выберите **GitHub Actions**.
 3. Отправьте изменения в `main` либо запустите **Actions → Deploy AlemFest to GitHub Pages → Run workflow**.
-4. Workflow выполняет `npm ci`, тесты, `npm run build` и публикует `dist`.
-5. После успешного запуска проверьте сайт, прямую ссылку выше и `https://USERNAME.github.io/AlemFest/images/festivals/nauryz.webp` (также фотографии остальных праздников).
+4. Workflow выполняет `npm ci`, тесты, получает путь сайта из настроек GitHub Pages и с этим путём собирает и публикует `dist`.
+5. Откройте опубликованный адрес из результата workflow и проверьте главную страницу и `#/festivals/nauryz`.
 
 Публикация Lovable и GitHub Pages — отдельные процессы. Для сборки в окружении Lovable сохранён `npm run build:lovable`.
 
